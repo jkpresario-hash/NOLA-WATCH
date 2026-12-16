@@ -1,9 +1,288 @@
 {
-  "updated": "2026-12-15T18:06:06.853434+00:00",
+  "updated": "2026-12-16T10:57:22.495214+00:00",
   "errors": [
     "Reddit: 최신 글 목록 수집이 중단됐습니다 (HTTP 404). 다음 수집 때 이어서 재시도합니다."
   ],
   "items": [
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "KqILNWEOMEo",
+      "title": "노상방뇨에 선수단과 나이트클럽까지? 이거 완전 미친x이네",
+      "url": "https://www.youtube.com/watch?v=KqILNWEOMEo",
+      "channel": "조코피TV",
+      "thumbnail": "https://i.ytimg.com/vi/KqILNWEOMEo/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "노상방뇨에 선수단과 나이트클럽까지?\n이거 완전 미친x이네",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-16",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "hdyQkNLeXao",
+      "title": "새해, 새로운 도시? 게일 벤슨, 펠리컨스 감독직 협상을 새해로 미루면서 새로운 도시 가능성 언급",
+      "url": "https://www.youtube.com/watch?v=hdyQkNLeXao",
+      "channel": "WDSU News",
+      "thumbnail": "https://i.ytimg.com/vi/hdyQkNLeXao/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "새해, 새로운 도시?\n게일 벤슨, 펠리컨스 감독직 협상을 새해로 미루면서 새로운 도시 가능성 언급",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-15",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "eRCmp4qI0A0",
+      "title": "Michael Porter Jr. Highlights vs. Sacramento Kings 12/13/2026",
+      "url": "https://www.youtube.com/watch?v=eRCmp4qI0A0",
+      "channel": "New Orleans Pelicans",
+      "thumbnail": "https://i.ytimg.com/vi/eRCmp4qI0A0/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "마이클 포터 주니어\n하이라이트 vs.\n새크라멘토 킹스 2026년 12월 13일",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-14",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "8e4sSTqLx1Y",
+      "title": "랜드리 주지사, 뉴올리언스 펠리컨스 잔류에 '자신감'",
+      "url": "https://www.youtube.com/watch?v=8e4sSTqLx1Y",
+      "channel": "WWLTV",
+      "thumbnail": "https://i.ytimg.com/vi/8e4sSTqLx1Y/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "랜드리 주지사, 뉴올리언스 펠리컨스 잔류에 '자신감'",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-16",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "etQYaZz8HFU",
+      "title": "MAKE THE NBA REAL AGAIN 💯 | NEW ORLEANS PELICANS | MICHAEL PORTRR JR | ZION WILLIAMSON | JOE DUMARS",
+      "url": "https://www.youtube.com/watch?v=etQYaZz8HFU",
+      "channel": "Alden Bynum",
+      "thumbnail": "https://i.ytimg.com/vi/etQYaZz8HFU/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "NBA를 다시 현실로 만드세요 💯 | 뉴올리언스 펠리컨스 | 마이클 포트 JR | 자이언 윌리엄슨 | 조 듀마스",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-14",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "Gne2NWfaq34",
+      "title": "맞대결 펼친 뒤 서로 트레이드됐다고? 😱",
+      "url": "https://www.youtube.com/watch?v=Gne2NWfaq34",
+      "channel": "Caitlin Court Vision",
+      "thumbnail": "https://i.ytimg.com/vi/Gne2NWfaq34/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "맞대결 펼친 뒤 서로 트레이드됐다고?\n😱",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-11",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "E27dstsemSg",
+      "title": "MISUNDERSTOOD: The New Orleans Pelicans' Win-Now Plan Around Zion Williamson Is Actually Obvious",
+      "url": "https://www.youtube.com/watch?v=E27dstsemSg",
+      "channel": "Locked On Pelicans",
+      "thumbnail": "https://i.ytimg.com/vi/E27dstsemSg/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "ready",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "오해: 자이언 윌리엄슨을 중심으로 한 뉴올리언스 펠리컨스의 윈나우 계획은 사실 명백하다",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-16",
+      "summary_source": "description",
+      "summary_original": [
+        "Jake Madison breaks down the franchise’s controversial strategy, spotlighting how these moves signal a clear push for immediate playoff success over long-term rebuilding, and the risks involved with banking on Zion Williamson’s health and Porter Jr.’s fit.",
+        "Key segments include trade rumors and targets like Jalen Smith, Brook Lopez, Darius Garland, and Jarrett Allen, alongside a candid discussion of roster needs at point guard and center.",
+        "Madison calls out coaching decisions, spotlights Jeremiah Fears’ developmental crossroads, and urges the Pelicans to fully commit to their chosen direction."
+      ],
+      "summary_ko": [
+        "Jake Madison은 논쟁의 여지가 있는 프랜차이즈의 전략을 분석하여 이러한 움직임이 장기적인 재구축보다 즉각적인 플레이오프 성공을 향한 확실한 추진을 어떻게 의미하는지, 그리고 Zion Williamson의 건강과 Porter Jr.의 적합성에 대한 투자와 관련된 위험을 강조합니다.",
+        "주요 부분에는 거래 소문과 Jalen Smith, Brook Lopez, Darius Garland, Jarrett Allen과 같은 대상과 포인트 가드 및 센터의 명단 요구 사항에 대한 솔직한 토론이 포함됩니다.",
+        "Madison은 코칭 결정을 촉구하고 Jeremiah Fears의 발달 교차로를 조명하며 Pelicans가 선택한 방향에 전적으로 전념할 것을 촉구합니다."
+      ]
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "vnzBNqARGiw",
+      "title": "TRADE UPDATE: Two New Orleans Pelicans Players Become Eligible, Two More Reportedly Want Out",
+      "url": "https://www.youtube.com/watch?v=vnzBNqARGiw",
+      "channel": "Locked On Pelicans - Hit",
+      "thumbnail": "https://i.ytimg.com/vi/vnzBNqARGiw/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "ready",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "무역 업데이트: 두 명의 뉴올리언스 펠리컨스 선수가 자격을 얻었고, 두 명은 더 나가기를 원하는 것으로 알려졌습니다",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-15",
+      "summary_source": "description",
+      "summary_original": [
+        "December 15th marks a turning point for the New Orleans Pelicans as Bennedict Mathurin and Trendon Watford become trade eligible, intensifying speculation about roster moves and future rotations.",
+        "While Watford’s defensive boost keeps him secure, Mathurin’s fit in the system comes into question as his playing time shrinks.",
+        "Rumors heat up as Herb Jones and Yves Missi both reportedly express interest in leaving New Orleans, raising big questions for the franchise’s core."
+      ],
+      "summary_ko": [
+        "12월 15일은 베네딕트 마투린(Bennedict Mathurin)과 트렌던 왓포드(Trendon Watford)가 트레이드 자격을 갖추게 되면서 뉴올리언스 펠리컨스에게 전환점이 되며 선수 명단 이동과 향후 로테이션에 대한 추측이 심화됩니다.",
+        "Watford의 수비 강화는 그를 안전하게 유지하지만 Mathurin의 플레이 시간이 줄어들면서 시스템에 대한 적합성이 의문시됩니다.",
+        "Herb Jones와 Yves Missi가 둘 다 뉴올리언스를 떠나는 데 관심을 표명하면서 프랜차이즈의 핵심에 대한 큰 질문을 제기하면서 소문이 뜨거워지고 있습니다."
+      ]
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "vqylD-9QWEU",
+      "title": "Lakers-Pelicans Reaction: LA Hangs On Late Without Luka, Walker Kessler Dominates Defensively",
+      "url": "https://www.youtube.com/watch?v=vqylD-9QWEU",
+      "channel": "Jovan Buha",
+      "thumbnail": "https://i.ytimg.com/vi/vqylD-9QWEU/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "레이커스-펠리컨스 반응: LA는 루카 없이 늦게 버티고 있으며 워커 케슬러가 수비적으로 우위를 점하고 있습니다.",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-15",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "00tAM3OQsuI",
+      "title": "5 Cities ALREADY Trying to Steal the Pelicans",
+      "url": "https://www.youtube.com/watch?v=00tAM3OQsuI",
+      "channel": "Brodie Brazil",
+      "thumbnail": "https://i.ytimg.com/vi/00tAM3OQsuI/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "이미 5개 도시에서 펠리컨을 훔치려 하고 있습니다",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-14",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "kind": "youtube",
+      "source": "YouTube",
+      "video_id": "5UPm1OUwhqc",
+      "title": "Jeff Teague DEBATES whether Michael Porter Jr. is BETTER than Trey Murphy | Nets-Pelicans",
+      "url": "https://www.youtube.com/watch?v=5UPm1OUwhqc",
+      "channel": "Club 520 Podcast",
+      "thumbnail": "https://i.ytimg.com/vi/5UPm1OUwhqc/hqdefault.jpg",
+      "published": "",
+      "discovered_at": "2026-12-16T10:46:46.045051Z",
+      "status": "partial",
+      "summary_policy": 4,
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "title_ko": "Jeff Teague는 Michael Porter Jr.의 여부에 대해 토론합니다.\n트레이 머피보다 낫다 | 네츠-펠리컨",
+      "transcript_error": "RequestBlocked",
+      "upload_date": "2026-12-14",
+      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
+      "summary_error": "ValueError"
+    },
+    {
+      "title": "Pelicans owner confirms talks with Kentucky but says she wants to keep team in New Orleans - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdGNDb3pXVU5xbHJoNEo1MWFRQ0I2NEtyNXRUQVoxLUw4aFQyRFJ4YXJQSElsRXlTaWs0UE9rNXJZMlhhckp6R1dIYklDQ3FoSHZzQlNvTHVpX3B1RjdUQkt3N2ExRURiMTJzblgxV2dOMGttSENhLXFMemVvc0Y3NlQ3dHNsc01fY3pVS3NxR0h2WVNwb05DakU2TkxvV0gzQ2NxVFNB?oc=5",
+      "source": "The Athletic (Pelicans)",
+      "kind": "news",
+      "published": "2026-12-16T05:22:00+00:00",
+      "thumbnail": "",
+      "language": "en",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
+      "status": "partial",
+      "source_id": "athletic",
+      "dedupe_text_en": "Pelicans owner confirms talks with Kentucky but says she wants to keep team in New Orleans",
+      "dedupe_original_title": "Pelicans owner confirms talks with Kentucky but says she wants to keep team in New Orleans",
+      "title_ko": "펠리컨스 구단주는 켄터키와의 협상을 확인했지만 뉴올리언스에서 팀을 유지하고 싶다고 말했습니다 - The New York Times",
+      "translation_errors": {},
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "content_error": "HTTP 403",
+      "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
+    },
+    {
+      "title": "Gayle Benson Reiterates Desire To Keep Pelicans In New Orleans - Hoops Rumors",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGRkUXNqNkZYeGdZcGMyX1ZWT2ZYc28tN2IzdHdXZG5ELURuczBVQ3FQMThXcWlDall2d2FwSVA4dFV0b3NMbUNYYWYwM0xLN09zejltVFFQb29HaVB3NXRCTTVYQjZ2RWdvcldOWU5PWGN6OWdIeWRCaGR5N0QxanRfMDRvMU1NTF9MZ3EyRWQxRzlLUzZwbzYwa3VXVjVXZHJ0NFVn?oc=5",
+      "source": "HoopsRumors",
+      "kind": "news",
+      "published": "2026-12-16T05:17:16+00:00",
+      "thumbnail": "https://cdn.hoopsrumors.com/files/2026/12/Gayle-Benson-900x600.jpg",
+      "language": "en",
+      "publisher": "Hoops Rumors",
+      "publisher_url": "https://www.hoopsrumors.com",
+      "status": "ready",
+      "source_id": "hoopsrumors",
+      "dedupe_text_en": "Gayle Benson Reiterates Desire To Keep Pelicans In New Orleans",
+      "dedupe_original_title": "Gayle Benson Reiterates Desire To Keep Pelicans In New Orleans",
+      "title_ko": "게일 벤슨(Gayle Benson)은 뉴올리언스에서 펠리컨을 유지하고 싶다는 소망을 되풀이했습니다.",
+      "translation_errors": {},
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "original_url": "https://www.hoopsrumors.com/2026/12/gayle-benson-reiterates-desire-to-keep-pelicans-in-new-orleans.html",
+      "event_facts_en": [],
+      "summary_en": [
+        "In a brief interview with Madeline Adams of Fox 8 New Orleans on Tuesday (Twitter video link), Pelicans owner Gayle Benson reiterated her desire to keep the team in New Orleans, as Jared Weiss of The Athletic relays.",
+        "The Pelicans’ lease at the state-owned Smoothie King Center reportedly runs through 2029, but the team and the state of Louisiana are said to be at an impasse in talks about how to fund an arena renovation project.",
+        "However, Benson also acknowledged she’s been in contact with Kentucky governor Andy Beshear in the event that arena renovation negotiations collapse and the Pelicans end up relocating."
+      ],
+      "summary_source": "article",
+      "summary_ko": [
+        "화요일 Fox 8 New Orleans의 Madeline Adams와의 짧은 인터뷰(Twitter 비디오 링크)에서 Pelicans의 구단주 Gayle Benson은 The Athletic의 Jared Weiss가 중계하는 것처럼 뉴올리언스에서 팀을 유지하고 싶다는 소망을 반복했습니다.",
+        "국영 스무디 킹 센터의 펠리컨스 임대 기간은 2029년까지인 것으로 알려졌지만, 팀과 루이지애나 주는 경기장 개조 프로젝트에 자금을 조달하는 방법을 논의하는 데 교착 상태에 빠진 것으로 알려졌습니다.",
+        "그러나 Benson은 경기장 개조 협상이 결렬되고 결국 Pelicans가 이전하게 될 경우를 대비하여 Andy Beshear 켄터키 주지사와 접촉하고 있음을 인정했습니다."
+      ],
+      "processed_at": "2026-12-16T10:49:54.080324+00:00"
+    },
     {
       "kind": "youtube",
       "source": "YouTube",
@@ -16,9 +295,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "뉴올리언스 펠리컨스 vs 로스앤젤레스 레이커스 | NBA | 오스틴 리브스 | 하이라이트",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-15",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -35,9 +314,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "🚨브루클린과 트레이드!\n뉴올리언스의 심상치 않은 움직임..",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -54,9 +333,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "다리우스 아커프 주니어(Darius Acuff Jr.)를 시청하세요.\n킹스가 펠리컨에게 패한 하이라이트 | NBC 스포츠 캘리포니아",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -73,9 +352,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "골든스테이트 워리어스 vs 뉴올리언스 펠리컨스 - 전체 게임 하이라이트 | 2026년 12월 7일 NBA 시즌",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -92,9 +371,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "CURRYYY Golden State Warriors vs New Orleans Pelicans 전체 게임 하이라이트 - 2026년 12월 7일 | NBA 사이즈",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-10",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -139,9 +418,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "로스앤젤레스 레이커스 대 뉴올리언스 펠리컨스 전체 경기 하이라이트 - 2026년 12월 14일 | NBA 시즌",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-15",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -214,9 +493,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "마이클 포터 주니어\n데뷔전에서 28 PTS로 펠리컨스 역사를 만들었습니다!\n🔥 | 2026년 12월 13일",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -233,9 +512,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "자말 모슬리 | 펠리컨 vs.\n레이커스 경기 후 인터뷰 2026년 12월 14일",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-15",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -252,9 +531,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "라이브 반응 포스트게임 쇼: 뉴올리언스 펠리컨스 vs 로스앤젤레스 레이커스",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-15",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -271,9 +550,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "새크라멘토 킹스 vs 뉴올리언스 펠리컨스 전체 경기 하이라이트 - 2026년 12월 13일 | NBA 시즌",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -290,9 +569,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "자이언 윌리엄슨 하이라이트 vs.\n로스앤젤레스 레이커스 12/14/26",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-15",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -309,9 +588,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "이것은 펠리컨 역사상 최악의 거래가 될 수 있습니다",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -328,9 +607,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "뉴올리언스 펠리컨스 vs 로스앤젤레스 레이커스 NBA 플레이 바이 플레이",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-15",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -347,9 +626,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "뉴올리언스 펠리컨스 vs 로스앤젤레스 레이커스 | 실시간 실황 및 반응",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-15",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -366,9 +645,9 @@
       "discovered_at": "2026-12-15T17:55:14.158650Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "경기 후 레이커스 트레이드?!",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -576,8 +855,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -595,8 +874,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -614,8 +893,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -633,8 +912,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -652,8 +931,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -671,8 +950,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -690,8 +969,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -765,8 +1044,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -784,9 +1063,9 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "라이브 반응 포스트게임 쇼: 뉴올리언스 펠리컨스 vs 새크라멘토 킹스",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -803,8 +1082,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -822,8 +1101,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -841,8 +1120,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -860,8 +1139,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-13",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -879,8 +1158,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-13",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -926,8 +1205,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-13",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -945,8 +1224,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-14",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -964,8 +1243,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-13",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -1011,8 +1290,8 @@
       "discovered_at": "2026-12-14T11:55:50.046395Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
-      "transcript_error": "IpBlocked",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-13",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
@@ -1098,9 +1377,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "@HorizonAllGo와 함께하는 바이유(Bayou) - 뉴올리언스 펠리컨스 농구 및 NBA 최고 슛",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-13",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1145,9 +1424,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "패널은 이 거래가 멍청했다고 말합니다.",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1164,9 +1443,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "골든스테이트 워리어스 vs 뉴올리언스 펠리컨스 경기 1차 하이라이트 | 2026년 12월 7일 | NBA 하이라이트",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1183,9 +1462,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "커리 복귀전 47득점 폭발!\n배시의 위닝샷으로 펠리컨스 제압!",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1202,9 +1481,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "펠리컨과 네츠는 올해 가장 무의미한 거래를 했습니다..",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1249,9 +1528,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "HERB JONES와 BEN MATHURIN 거래에 대해 이야기하는 펠리컨!",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-13",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1268,9 +1547,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "\"아주 이상한 거래\": 마이클 포터 주니어\n머피 무역 반응에 대한 | 네츠 x 펠리컨",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1287,9 +1566,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Unc & Iso Joe는 Zion Williamson의 거래 후 일수가 계산되는지에 대해 토론합니다. Trey Murphy | 나이트캡",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1306,9 +1585,9 @@
       "discovered_at": "2026-12-13T11:09:40.885426Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "펠리컨들은 필사적으로 이 일을 해내려고 노력하고 있습니다...",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1427,9 +1706,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "'복귀전 47점·3점 9개 폭발', 종료 0.1초 번복 뚫고 40일 만에 원정 6연패 끊은 커리 | NBA 골든스테이트 VS 뉴올리언스",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1474,9 +1753,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "나는 트레이 머피 트레이드를 좋아한다",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1549,9 +1828,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "복귀전 47점 폭발!\n커리가 뒤집은 1점 차 대역전극",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1568,9 +1847,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "피스톤스 영입 대상 제외!\n케이드 커닝햄 & 제일런 듀런 부상 업데이트",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1587,9 +1866,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Shams는 Nets-Pelicans 거래에 대해 보고하고 또 다른 AD 거래가 곧 임박할 것으로 예측 | 스포츠센터",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1606,9 +1885,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "게일 벤슨은 펠리컨스를 파는 것이 아니지만, 팀 이적과 파는 것을 혼동하지 말라고 말했습니다.",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1625,9 +1904,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "레이커스는 펠리컨과의 거래 가능성이 훨씬 높아졌습니다..",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1644,9 +1923,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Bobby Marks는 Nets의 Michael Porter Jr. 트레이드에 대해 자세히 설명합니다.\n그리고 테런스 만이 펠리컨에게 🏀",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1663,9 +1942,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "내부자: Brooklyn Nets 또는 New Orleans Pelicans가 Michael Porter Jr.-Trey Murphy 트레이드에서 승리했습니까?",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1682,9 +1961,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Nets & Pelicans 교환 Trey Murphy & MPJ 이상한 거래 | 너드 세쉬",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-12",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1729,9 +2008,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "라이브 반응 포스트게임 쇼: 뉴올리언스 펠리컨스 vs 브루클린 네츠",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1748,9 +2027,9 @@
       "discovered_at": "2026-12-12T13:17:10.917829Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "🚨펠리컨스 무역 소문 및 결과 | 마이클 포터 주니어 가능?",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -1843,7 +2122,7 @@
       "dedupe_original_title": "Trey Murphy gives the Nets a legitimate building block entering his prime",
       "title_ko": "Trey Murphy는 Nets에게 전성기를 맞이하는 합법적인 빌딩 블록을 제공합니다 - The New York Times",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 403",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -1991,7 +2270,7 @@
       "dedupe_original_title": "How valuable were the first-round picks Nets traded for Trey Murphy?",
       "title_ko": "Trey Murphy가 트레이드된 1라운드 지명권은 얼마나 가치가 있었나요?\n- 뉴욕타임스",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 403",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -2007,9 +2286,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "자이언 윌리엄슨 하이라이트 vs.\n브루클린 네츠 2026년 12월 10일",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2026,9 +2305,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "워리어스의 스테판 커리는 복귀전의 마에스트로였습니다.\n펠리컨 | NBC 스포츠 베이 지역",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2045,9 +2324,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "골든스테이트 vs 뉴올리언스｜커리 출전 변수가 바꾸는 수비",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-07",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2092,9 +2371,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "펠리컨스를 향한 폭탄선언 — NBA 최대 규모의 이적!\n이 소식에 충격에 빠진 베이 에어리어",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2111,9 +2390,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Malik Monk는 Kings 게임 확인 거부에 대해 설명합니다.",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-05",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2130,9 +2409,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "펠리컨의 천둥 | 전체 게임 하이라이트 | 2026년 12월 6일",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-07",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2177,9 +2456,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "네츠는 마이클 포터 주니어를 트레이드했다.\n펠리컨에게 🚨 | 무역 등급",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2224,9 +2503,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "브루클린 네츠 vs 뉴올리언스 펠리컨스 전체 경기 하이라이트 - 2026년 12월 10일 | NBA 시즌",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2271,9 +2550,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "속보: 펠리컨스 트레이드 트레이 머피 III & 조던 풀을 브루클린으로 트레이드 | 긴급 라이브 반응",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2290,9 +2569,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Nets는 서로 플레이한 직후 Trey Murphy & Poole을 위해 MPJ를 Pelicans로 교환합니다.",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2309,9 +2588,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "NETS & PELICANS 무역은 레이커스에 영향을 미칩니다!",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2328,9 +2607,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "트레이 머피 III 하이라이트 vs.\n브루클린 네츠 2026년 12월 10일",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2347,9 +2626,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "비상 포드: 브루클린 네츠 트레이드 마이클 포터 주니어, 트레이 머피를 위해 펠리컨에 두 명의 첫 번째 트레이드",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2366,9 +2645,9 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-15T17:55:14.158650Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Julius Randle이 클러치를 전달합니다 🍿 Nets의 연장전 승리에서 32 PTS를 떨어뜨렸습니다 | ESPN의 NBA",
-      "transcript_error": "IpBlocked",
+      "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError"
@@ -2413,7 +2692,7 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "나는 이것 때문에 완전히 역겨워졌습니다…",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
@@ -2432,7 +2711,7 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "펠리컨스는 트레이 머피를 MPJ로 트레이드했습니다.",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
@@ -2451,7 +2730,7 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "자말 모슬리 | 펠리컨 vs.\nNets 경기 후 인터뷰 2026년 12월 10일",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-11",
@@ -2470,7 +2749,7 @@
       "discovered_at": "2026-12-11T13:09:21.728250Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Jalen Green의 Pelicans 데뷔는 미쳤습니다 ...",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
@@ -2723,7 +3002,7 @@
       "discovered_at": "2026-12-10T13:12:50.323590Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-10",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -2798,7 +3077,7 @@
       "discovered_at": "2026-12-10T13:12:50.323590Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-10",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -2873,7 +3152,7 @@
       "discovered_at": "2026-12-10T13:12:50.323590Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-09",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -2998,7 +3277,7 @@
       "discovered_at": "2026-12-09T23:58:18.936890Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "Pelicans All-Access: Jalen Green이 Pelicans 데뷔에 등장합니다.",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-09",
@@ -3039,13 +3318,13 @@
       "video_id": "ReGYwS_f0Nw",
       "title": "Last Minutes Highlights Golden State Warriors vs New Orleans Pelicans December 7 2026",
       "url": "https://www.youtube.com/watch?v=ReGYwS_f0Nw",
-      "channel": "LastMinutesHighlights",
+      "channel": "FourthQuarter GameHighlights",
       "thumbnail": "https://i.ytimg.com/vi/ReGYwS_f0Nw/hqdefault.jpg",
       "published": "",
       "discovered_at": "2026-12-09T23:58:18.936890Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "마지막 순간 하이라이트 Golden State Warriors vs New Orleans Pelicans 2026년 12월 7일",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
@@ -3064,7 +3343,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3083,7 +3362,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "VideoUnplayable",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3130,7 +3409,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3149,7 +3428,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3168,7 +3447,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3187,7 +3466,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3206,7 +3485,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3253,7 +3532,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3300,7 +3579,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3319,7 +3598,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3338,7 +3617,7 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3357,76 +3636,12 @@
       "discovered_at": "2026-12-09T08:59:24.372320Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
       "summary_error": "ValueError",
       "title_ko": "스티븐 커리의 47점 대작\n펠리컨"
-    },
-    {
-      "title": "Pelicans Roost - Pelicans Report",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fMmVFUndRd3Bud3FqQ1FpNVY1b0RhMlFCckRXdVg5ZEp5V2QzOGhMQmNoVlp2V2Z2bVJudmljLVQwODhKUUJfTnpkT1dsS1VFS1NNQm5paEJQMFhCWXJzcFRMZXl5ZTJlc28xSVBjU1Fmdw?oc=5",
-      "source": "Pelicans Report",
-      "kind": "news",
-      "published": "2026-12-09T08:00:00+00:00",
-      "thumbnail": "",
-      "language": "en",
-      "publisher": "Pelicans Report",
-      "publisher_url": "https://www.pelicansreport.com",
-      "status": "ready",
-      "source_id": "pelicansreport",
-      "dedupe_text_en": "Pelicans Roost",
-      "dedupe_original_title": "Pelicans Roost",
-      "title_ko": "펠리컨 휴식처 - 펠리컨 보고서",
-      "translation_errors": {},
-      "last_attempt_at": "2026-12-13T11:12:46.752197+00:00",
-      "original_url": "https://www.pelicansreport.com/forumdisplay.php?2-Pelicans-Roost",
-      "event_facts_en": [],
-      "summary_en": [
-        "Discuss, debate and celebrate the New Orleans Pelicans, NBA & everything related to Basketball",
-        "- Pelicans vs OKC bench (Pre-season) Started by stevemadden504, 10-06-2026 09:18 PM",
-        "- Who Are the Greatest New Orleans Basketball Fans of All Time?"
-      ],
-      "summary_source": "article",
-      "summary_ko": [
-        "뉴올리언스 펠리컨스, NBA 및 농구와 관련된 모든 것에 대해 토론하고 토론하고 축하하세요.",
-        "- 펠리컨스 대 OKC 벤치(프리시즌) stevemadden504에 의해 시작됨, 2026년 10월 6일 오후 9시 18분",
-        "- 역대 최고의 뉴올리언스 농구 팬은 누구입니까?"
-      ],
-      "processed_at": "2026-12-13T11:13:08.434757+00:00"
-    },
-    {
-      "title": "Jordan Dumars’ Role With Pelicans Called Into Question - Hoops Rumors",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0l3VzkzTTh5dXFlakREb0pQdlNNNl82bjFFRE9sam94OEo3bGtYT1o2MlAtQ1h2aFFGeGtLcDhoTEtDcm9hV0RjM1pOaFAtMjdfeGdKMHJzRVFIYkpaaUJpRUQyZGhaeWdzSXBTNTZhQWNKc1hEbm9uaXFrWUZMN3lOc1FZRklBR21RRFpIUUczQnN1c0drVElR?oc=5",
-      "source": "HoopsRumors",
-      "kind": "news",
-      "published": "2026-12-08T20:03:36+00:00",
-      "thumbnail": "https://cdn.hoopsrumors.com/files/2025/03/Pelicans-general-logo-900x600.jpg",
-      "language": "en",
-      "publisher": "Hoops Rumors",
-      "publisher_url": "https://www.hoopsrumors.com",
-      "status": "ready",
-      "source_id": "hoopsrumors",
-      "dedupe_text_en": "Jordan Dumars’ Role With Pelicans Called Into Question",
-      "dedupe_original_title": "Jordan Dumars’ Role With Pelicans Called Into Question",
-      "translation_errors": {},
-      "last_attempt_at": "2026-12-10T13:16:08.018931+00:00",
-      "original_url": "https://www.hoopsrumors.com/2026/12/jordan-dumars-role-with-pelicans-called-into-question.html",
-      "event_facts_en": [],
-      "summary_en": [
-        "Since being hired as the Pelicans’ executive vice president of basketball operations in the spring of 2025, Joe Dumars has preached accountability, according to Christian Clark of The Athletic, who observes that Dumars issued a statement in the press release announcing his hiring that referenced his desire to instill a culture built on “smart decision-making and a no-excuses mindset.”",
-        "However, after speaking to over 20 sources, including several current and former team staffers, Clark says that many of those sources believe Joe’s son Jordan Dumars isn’t being held to the same standard that the Pelicans players are.",
-        "He was eventually listed on the team’s website as an “executive advisor” and has worked closely with Joe and senior VP of basketball operations Troy Weaver since that preseason trip last fall, but his qualifications for such a high-ranking front office role have been questioned, as has his behavior around Pelicans players, Clark says."
-      ],
-      "summary_source": "article",
-      "processed_at": "2026-12-10T13:18:53.659040+00:00",
-      "title_ko": "펠리컨과 함께한 Jordan Dumars의 역할에 대한 의문이 제기됨 - Hoops Rumors",
-      "summary_ko": [
-        "The Athletic의 Christian Clark에 따르면 2025년 봄에 Pelicans의 농구 운영 수석 부사장으로 고용된 이후 Joe Dumars는 책임을 강조해 왔습니다. Dumars는 보도 자료에서 Dumars가 \"현명한 의사 결정과 변명의 여지가 없는 사고 방식\"에 기반을 둔 문화를 주입하려는 열망을 언급하는 그의 고용을 발표하는 성명을 발표한 것을 관찰했습니다.",
-        "그러나 여러 현직 및 전직 팀 직원을 포함하여 20개가 넘는 소식통과 대화한 후 Clark은 이러한 소식통 중 많은 수가 Joe의 아들 Jordan Dumars가 Pelicans 선수와 동일한 기준을 따르지 않는다고 믿고 있다고 말했습니다.",
-        "그는 결국 팀의 웹사이트에 \"임원 고문\"으로 등재되었으며 지난 가을 프리시즌 여행 이후 Joe 및 농구 운영 수석 부사장인 Troy Weaver와 긴밀히 협력해 왔습니다. 그러나 그러한 고위 프런트 오피스 역할에 대한 그의 자격은 의심스럽고 펠리컨스 선수들에 대한 그의 행동도 의문시되었다고 Clark은 말합니다."
-      ]
     },
     {
       "kind": "youtube",
@@ -3440,7 +3655,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3459,7 +3674,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3478,7 +3693,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3497,7 +3712,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "title_ko": "새크라멘토 킹스 vs 뉴올리언스 펠리컨스 전체 경기 하이라이트 - 2026년 11월 30일 | NBA 시즌",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-01",
@@ -3516,7 +3731,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3535,7 +3750,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3554,7 +3769,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3601,7 +3816,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -3620,7 +3835,7 @@
       "discovered_at": "2026-12-08T09:21:55.974746Z",
       "status": "partial",
       "summary_policy": 4,
-      "summary_attempted_at": "2026-12-13T11:09:40.885426Z",
+      "summary_attempted_at": "2026-12-16T10:46:46.045051Z",
       "transcript_error": "RequestBlocked",
       "upload_date": "2026-12-08",
       "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
@@ -4959,233 +5174,6 @@
       "summary_error": "ValueError"
     },
     {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "jbCqJExoWbA",
-      "title": "Suns Swap Jalen Green For Dejounte Murray, The Nuggets Are Depressing & NBA Trivia",
-      "url": "https://www.youtube.com/watch?v=jbCqJExoWbA",
-      "channel": "No Dunks",
-      "thumbnail": "https://i.ytimg.com/vi/jbCqJExoWbA/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "Suns는 Jalen Green을 Dejounte Murray로 교체하고 Nuggets는 우울합니다 및 NBA 퀴즈",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "JOj8_iQXEfs",
-      "title": "The First Big NBA Trade Just Happened",
-      "url": "https://www.youtube.com/watch?v=JOj8_iQXEfs",
-      "channel": "Sporting Logically",
-      "thumbnail": "https://i.ytimg.com/vi/JOj8_iQXEfs/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "최초의 대규모 NBA 트레이드가 방금 일어났습니다.",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "TgjQp_F3B1w",
-      "title": "LAKERS at PELICANS | FULL GAME HIGHLIGHTS | December 2, 2026",
-      "url": "https://www.youtube.com/watch?v=TgjQp_F3B1w",
-      "channel": "NBA",
-      "thumbnail": "https://i.ytimg.com/vi/TgjQp_F3B1w/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "레이커스의 펠리컨 | 전체 게임 하이라이트 | 2026년 12월 2일",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "XM77c4CAYjk",
-      "title": "Bobby Marks details the Pelicans' trade of Dejounte Murray for Suns' Jalen Green | NBA on ESPN",
-      "url": "https://www.youtube.com/watch?v=XM77c4CAYjk",
-      "channel": "NBA on ESPN",
-      "thumbnail": "https://i.ytimg.com/vi/XM77c4CAYjk/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "Bobby Marks는 Pelicans의 Dejounte Murray와 Suns의 Jalen Green 트레이드에 대해 자세히 설명합니다. ESPN의 NBA",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "bL1W7Q2xDpk",
-      "title": "BREAKING: Pelicans TRADE Dejounte Murray for Jalen Green Did the Pels Get Better? | INSTANT REACTION",
-      "url": "https://www.youtube.com/watch?v=bL1W7Q2xDpk",
-      "channel": "Locked On Pelicans",
-      "thumbnail": "https://i.ytimg.com/vi/bL1W7Q2xDpk/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "ready",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-03T23:13:25.303937Z",
-      "title_ko": "속보: Jalen Green을 위한 Pelicans TRADE Dejounte Murray Pels가 좋아졌습니까?\n| 즉각적인 반응",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "summary_source": "description",
-      "summary_original": [
-        "New Orleans Pelicans and Phoenix Suns swap problems as Dejounte Murray heads to Phoenix and Jalen Green lands in New Orleans.",
-        "Jake Madison breaks down how this unexpected move impacts the Pelicans’ roster construction, financial flexibility, and their quest for playoff relevance.",
-        "Key topics include Jalen Green’s inconsistent scoring and defensive struggles, the opportunity cost of the trade, and what comes next for players like Jordan Poole, Bennedict Mathurin, Zion Williamson, and rookie Jeremiah Fears."
-      ],
-      "summary_ko": [
-        "Dejounte Murray가 Phoenix로 향하고 Jalen Green이 New Orleans로 향하면서 New Orleans Pelicans와 Phoenix Suns는 문제를 교환합니다.",
-        "Jake Madison은 이러한 예상치 못한 움직임이 Pelicans의 명단 구성, 재정적 유연성 및 플레이오프 관련성 추구에 어떤 영향을 미치는지 분석합니다.",
-        "주요 주제에는 Jalen Green의 일관되지 않은 득점 및 수비 투쟁, 거래의 기회 비용, Jordan Poole, Bennedict Mathurin, Zion Williamson 및 신인 Jeremiah Fears와 같은 플레이어의 다음 단계가 포함됩니다."
-      ]
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "onKNjn7BibM",
-      "title": "Unc & Iso SUPRISED that the Suns trade the Pelicans Jalen Green for De’jontae  Murray | Nightcap",
-      "url": "https://www.youtube.com/watch?v=onKNjn7BibM",
-      "channel": "Nightcap",
-      "thumbnail": "https://i.ytimg.com/vi/onKNjn7BibM/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "Unc & Iso는 Suns가 Pelicans Jalen Green을 De'jontae Murray와 교환한 것에 놀랐습니다 | 나이트캡",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "iha3HLzv3Yg",
-      "title": "Unc & Iso IMPRESSED by Luka’s 45 points to beat the Pelicans, Can Luka keep this up? | Nightcap",
-      "url": "https://www.youtube.com/watch?v=iha3HLzv3Yg",
-      "channel": "Nightcap",
-      "thumbnail": "https://i.ytimg.com/vi/iha3HLzv3Yg/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "Unc & Iso는 Luka가 45점으로 Pelicans를 꺾은 것에 깊은 인상을 받았습니다. Luka가 이를 계속할 수 있을까요?\n| 나이트캡",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "GOM41o7AkqI",
-      "title": "Los Angeles Lakers vs New Orleans Pelicans Full Game Highlights - December 2, 2026 | NBA Season",
-      "url": "https://www.youtube.com/watch?v=GOM41o7AkqI",
-      "channel": "GAMETIME HIGHLIGHTS",
-      "thumbnail": "https://i.ytimg.com/vi/GOM41o7AkqI/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "로스앤젤레스 레이커스 대 뉴올리언스 펠리컨스 전체 경기 하이라이트 - 2026년 12월 2일 | NBA 시즌",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "ceJZUVLpN0E",
-      "title": "The SHOCKING TRUTH behind the Dejounte Murray trade REVEALED...",
-      "url": "https://www.youtube.com/watch?v=ceJZUVLpN0E",
-      "channel": "Pelicans Digest",
-      "thumbnail": "https://i.ytimg.com/vi/ceJZUVLpN0E/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "ready",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-03T23:13:25.303937Z",
-      "title_ko": "Dejounte Murray 거래 뒤에 숨은 충격적인 진실이 밝혀졌습니다.",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "summary_source": "description",
-      "summary_original": [
-        "Murray came to New Orleans from Atlanta in June 2024, in a deal that cost the Pelicans 2 first-round picks, Dyson Daniels, Larry Nance Jr.",
-        "He played 54 games in 3 seasons with the Pelicans, last played on November 11 and requested a trade on November 13.",
-        "The Pelicans' second-round picks in 2032 and 2033 are expected to go to Phoenix, though full final confirmation of the deal is still pending."
-      ],
-      "summary_ko": [
-        "머레이는 2024년 6월 애틀랜타에서 뉴올리언스로 왔고, 펠리컨스의 1라운드 지명권 2개, 다이슨 다니엘스, 래리 낸스 주니어가 희생된 계약을 맺었습니다.",
-        "그는 펠리컨스와 함께 3시즌 동안 54경기를 뛰었고 11월 11일 마지막 경기를 했고 11월 13일 트레이드를 요청했다.",
-        "2032년과 2033년 펠리컨스의 2라운드 지명권은 피닉스로 갈 것으로 예상되지만, 거래에 대한 완전한 최종 확정은 아직 보류 중입니다."
-      ]
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "_Fc8Ebih_S8",
-      "title": "Devin Booker reacts to Jalen Green trade to Pelicans for Dejounte Murray 👀",
-      "url": "https://www.youtube.com/watch?v=_Fc8Ebih_S8",
-      "channel": "Chaz NBA",
-      "thumbnail": "https://i.ytimg.com/vi/_Fc8Ebih_S8/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "Devin Booker는 Jalen Green이 Dejounte Murray를 위해 Pelicans로 트레이드한 것에 반응합니다.",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
-      "kind": "youtube",
-      "source": "YouTube",
-      "video_id": "pO7jcFlmtx8",
-      "title": "Suns & Pelicans Green-Murray TRADE REACTION + Nuggets meltdown, ‘Mind The Game’ drama, NBA schedule",
-      "url": "https://www.youtube.com/watch?v=pO7jcFlmtx8",
-      "channel": "Hoops Tonight",
-      "thumbnail": "https://i.ytimg.com/vi/pO7jcFlmtx8/hqdefault.jpg",
-      "published": "",
-      "discovered_at": "2026-12-03T23:13:25.303937Z",
-      "status": "partial",
-      "summary_policy": 4,
-      "summary_attempted_at": "2026-12-10T13:12:50.323590Z",
-      "title_ko": "선즈앤펠리컨스 그린-머레이 무역반응 + 너겟츠 멜트다운, '마인드 더 게임' 드라마, NBA 일정",
-      "transcript_error": "RequestBlocked",
-      "upload_date": "2026-12-03",
-      "error": "자막·영상 설명을 확인해 한국어 요약 3개 이상을 준비하고 있습니다.",
-      "summary_error": "ValueError"
-    },
-    {
       "title": "Zion Williamson is somewhere on the “LaMelo Ball to Ja Morant spectrum” in terms of trade value, per Tim MacMahon. If Zion ever wants out of New Orleans it is not something that is expected to play out in public knowledge",
       "url": "https://www.reddit.com/r/NOLAPelicans/comments/1xy2cjl/zion_williamson_is_somewhere_on_the_lamelo_ball/",
       "source": "Reddit · NOLAPelicans",
@@ -5194,7 +5182,7 @@
       "thumbnail": "https://preview.redd.it/cjighsyaqz1i1.png?width=640&crop=smart&auto=webp&s=eb766390153e3170ff85dd9a99357d539be36b3c",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "body_en": "",
       "comments": [
         {
@@ -5262,7 +5250,7 @@
       "thumbnail": "https://external-preview.redd.it/bhGPWWHjctpL7RAfuFxFxjSYNcjGlzcnkvkxlKT0DV4.jpeg?width=640&crop=smart&auto=webp&s=961bfdfdd54a8d3d2d6e35bebcb45516b3cb7a48",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "[Windhorst] “지난 며칠 동안 여러 팀과의 토론에서 여러 팀이 Dejounte Murray를 '위기 자산'으로 본다고 말했습니다.\n당신이 그 사람과 거래한다면 그 사람을 데려가는 것 외에 보상도 원할 정도입니다.”"
@@ -5334,7 +5322,7 @@
       "thumbnail": "https://preview.redd.it/6uaky9geqw1i1.jpeg?width=140&height=140&crop=1:1,smart&auto=webp&s=219a3277440234bb596e56da3d92da786774832f",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "빌어먹을 공 Z를 쏴라...\n게임당 12번의 샷만 얻을 수 있을 정도로 효율적입니다."
@@ -5350,7 +5338,7 @@
       "status": "partial",
       "body_ko": "이 게시물에는 이전 Reddit에서 지원되지 않는 콘텐츠가 포함되어 있습니다.\n전체 게시물을 보려면 여기를 클릭하세요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "게임 스레드: 골든스테이트 워리어스(8-5) 대 뉴올리언스 펠리컨스(4-10) 라이브 스코어 | NBA | 2026년 11월 16일"
@@ -5364,7 +5352,7 @@
       "thumbnail": "https://preview.redd.it/xuhhy9pgqu1i1.jpeg?width=640&crop=smart&auto=webp&s=d8d8e36af59725c585ac255303b8de10f9e471dc",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "body_en": "",
       "comments": [
         {
@@ -5454,7 +5442,7 @@
       "body_en": "Why doesn't he just hire Sochan? He’d be an extra defender, after all.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "wymtime",
@@ -5481,7 +5469,7 @@
       "body_en": "How does the Bucks pick work for us? What should we hope for, I’m dumb",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "우리는 어떤 초안 사진을 소유하고 있나요?",
@@ -5496,7 +5484,7 @@
       "thumbnail": "https://preview.redd.it/w4nlcujdmt1i1.jpeg?width=640&crop=smart&auto=webp&s=752b010795f5f6bec1def5420c9702ea69b71fc3",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "역방향으로만 움직인다고 들었는데.."
@@ -5511,7 +5499,7 @@
       "body_en": "Playing 30 minutes in the G and then getting put on Jamal Murray that same day is no joke, and he balled out! Love to see this kind of heart",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "Jaron Pierre Jr.에게 인사드립니다.\n어제 Pels와 Squadron을 막아냈어요!",
@@ -5527,7 +5515,7 @@
       "body_en": "I’m frustrated with this team too, but I think we’re putting too much of the Dejounte situation on Dumars and Weaver.\nThey didn’t trade for him. David Griffin’s front office did. This administration inherited him, his contract, and the complications that came with his injuries. That doesn’t give them a free pass, but “they should’ve just traded him” makes it sound a lot easier than it probably was.\nYou need another team willing to take on a 30-year-old guard coming off an Achilles injury, making roughly $64 million between this season and next if he picks up his option. Wanting to move him doesn’t mean there’s a reasonable deal sitting there.\nMy theory—and that’s all it is—is that we were trying to win games while also rebuilding his trade value.\nYou need to show teams he’s healthy and can contribute, but you’re also trying to develop Fears and figure out a lineup that actually works. Personally, I want Herb out there setting the defensive tone. Trying to accomplish all of that at once feels like part of this mess.\nI can also see how Dejounte could feel like he’s becoming the scapegoat. The fit can be bad without every problem being his fault. And if he already wanted a different situation, I can understand why this would get frustrating. That doesn’t mean every reaction is justified, either.\nWhere Dumars, Weaver and Mosley deserve criticism is how they’ve managed it. If the fit isn’t working, what’s the plan? How long do you keep forcing it, and what is that doing to everybody else’s role?\nGriffin’s front office owns the original move. This front office owns the response. Dejounte owns his play and how he handles the situation. There’s enough accountability to go around.\nI just don’t buy that this entire thing happened because Dumars and Weaver wouldn’t press some magic “trade Dejounte” button.\nAm I giving them too much benefit of the doubt? I love this team. I just wish watching them didn’t have to be this fucking exhausting.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -5626,7 +5614,7 @@
       "body_en": "Unpopular opinion: Let the 2027 lottery determine what you're looking for with teardown trades. Having the better first of Bucks/Pelicans means receiving 4 to 6 balls if both teams finish 9th or lower in their conference in regular season wins. (Standard max is 3)\n.\nYou go ahead and trade Murray because he's toxic and Poole because he's an expiring.\n.\nLanding a high pick means trade returns can be an array of supporting assets to go alongside the players still on rookie contracts. Otherwise, you can tell buyers to acquire a premium pick first.\n.\nPlus, remember the Jordan Hawkins trade? The resulting $7 M trade exception will be good until next September. The team will far enough below the luxury tax line to actually use it.\nYou could:\n- Take on a minor contract to move up (or exchange second rounders for firsts)\n- Pick up assets from an apron team looking to cut costs\n- Execute a pair of simultaneous trades unworkable as a single deal (like the CJ/Nance trades)",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -5664,7 +5652,7 @@
         "You go ahead and trade Murray because he's toxic and Poole because he's an expiring."
       ],
       "processed_at": "2026-11-17T00:55:38.197190+00:00",
-      "content_error": "HTTP 404",
+      "content_error": "HTTP 429",
       "title_ko": "밀워키의 복권 확률",
       "body_ko": "인기 없는 의견: 2027년 복권이 분해 거래에서 원하는 것을 결정하게 하세요.\nBucks/Pelicans 중 더 나은 첫 번째를 갖는다는 것은 두 팀이 정규 시즌 승리에서 컨퍼런스에서 9위 이하를 마치면 4~6개의 공을 받는 것을 의미합니다.\n(표준 최대값은 3입니다)\n.\nMurray는 독성이 있기 때문에 계속해서 거래하고 Poole은 만료되기 때문에 거래하십시오.\n.\n높은 선택을 한다는 것은 거래 수익이 아직 신인 계약을 맺고 있는 플레이어와 함께 사용할 수 있는 일련의 지원 자산이 될 수 있음을 의미합니다.\n그렇지 않으면 구매자에게 프리미엄 픽을 먼저 획득하라고 지시할 수 있습니다.\n.\n게다가 조던 호킨스 거래를 기억하시나요?\n이에 따른 700만 달러의 무역 예외는 내년 9월까지 유효합니다.\n팀은 실제로 이를 사용할 수 있을 만큼 사치세 한도보다 훨씬 낮을 것입니다.\n다음을 수행할 수 있습니다.\n- 마이너 계약을 맺고 승진하세요(또는 2라운드 참가자를 1라운드 선수로 교환)\n- 비용 절감을 원하는 에이프런 팀으로부터 자산을 픽업합니다.\n- 실행 불가능한 두 개의 거래를 단일 거래로 동시에 실행합니다(예: CJ/Nance 거래).",
       "summary_ko": [
@@ -5683,7 +5671,7 @@
       "body_en": "Would you guys be willing to trade DJM for Max Strus and Derick Jones Jr? It works on trade machine. I realize DJM is a much better asset on paper, but he seems to be wrecking your locker room and isn’t a good fit with the team. Strus and DJJ would give you two highly efficient 3 point shooters which you guys desperately need for floor spacing. For the Clippers, we need to consolidate players and free up playing time for our young guys.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "MnstrPoppa",
@@ -5761,7 +5749,7 @@
       "body_en": "This might be a bad idea but I would like to see a lineup that includes zion, karlo and queen with 1 guard like fears or poole and murphy/bey at SG. Z is not a big man he is really a small forward with his playstyle. Karlo can stretch the floor and queen can playmake from the top of the key.\nObviously defense would be a problem but i think that is always going to be a problem with this roster.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "Unusual-Emphasis7056",
@@ -5805,7 +5793,7 @@
       "status": "partial",
       "body_ko": "이 게시물에는 이전 Reddit에서 지원되지 않는 콘텐츠가 포함되어 있습니다.\n전체 게시물을 보려면 여기를 클릭하세요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "경기 후 스레드: 덴버 너기츠(7-4), 뉴올리언스 펠리컨스(4-10), 116-108 패배 | NBA | 2026년 11월 14일"
@@ -5820,7 +5808,7 @@
       "body_en": "To be honest I wanna see Jordan Poole more in 4th quarters. We were down 10-12 tonight with a couple minutes to play, and I think Jordan Poole is the guy who can light up from three and take the game over. We are never gonna come back from that with Zion and Fears driving for layups",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -5900,7 +5888,7 @@
         "We are never gonna come back from that with Zion and Fears driving for layups"
       ],
       "processed_at": "2026-11-16T10:44:27.402123+00:00",
-      "content_error": "HTTP 429",
+      "content_error": "HTTP 404",
       "title_ko": "폐막 게임",
       "body_ko": "솔직히 말해서 나는 4쿼터에서 조던 풀을 더 보고 싶다.\n오늘 밤 우리는 10-12로 뒤져 있었고 플레이 시간은 몇 분밖에 남지 않았습니다. 저는 조던 풀이 3점에서 빛을 발하고 게임을 장악할 수 있는 사람이라고 생각합니다.\n우리는 레이업을 위해 운전하는 Zion과 Fears와 함께 결코 다시는 돌아오지 못할 것입니다.",
       "summary_ko": [
@@ -5983,7 +5971,7 @@
       "title_ko": "트레이 영(Trey Young)과 트레이드하시겠습니까?",
       "body_ko": "DJM만으로는 Trey Young을 확보할 수 없습니다.\n제 질문은 그의 수비적 단점을 알고 있다고 생각하시겠습니까?\n공격적으로 그는 독특한 사람입니다.\n나는 애틀랜타에서 수년간 그를 지켜보았는데 그는 정말 감동적이었습니다.\n하지만 그는 코트에서 토스터를 변호할 수 없습니다.\n당신은 할 것인가, 그렇지 않을 것인가?\n왜 그리고 왜 안되는가?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -6082,7 +6070,7 @@
       "title_ko": "Bey가 이 3개를 만든 후는 80-77이었습니다...",
       "body_ko": "그리고 나는 그들이 다시 돌아와서 오늘 밤 경기에 어떤 추진력을 얻게 될 것이라는 약간의 호피움/환상을 가지고 있었습니다.\n하지만 아니, 그들은 이후에 62-34로 이겼기 때문에 오늘 밤 Murray가 그들을 상대로 50점을 내는 것을 보지 않음으로써 고문을 피하고 싶습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -6179,7 +6167,7 @@
       "title_ko": "우리는 89년에 스퍼스에게 패할 것입니다",
       "body_ko": "우리는 51점차로 Warriors에게 패했습니다.\nWarriors는 방금 Spurs에게 38점차로 패했습니다.\n우리는 다음 주에 스퍼스와 경기를 할 거예요.\n51+38=89.\n수학이 확인되는 거죠, 그렇죠?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -6255,7 +6243,7 @@
       "title_ko": "모든 운명은 우울하지 않은가?",
       "body_ko": "펠리컨스에 관한 이야기는 왜 항상 불운한 이야기로 그려지나요... 미디어에서 나오는 작은 시장 편견으로 이해합니다... 어쩐지 이 팀이 좋지 않으면 \"그들은 시애틀로 이사해야 합니다\"tf... 다른 팀에 대해 그런 종류의 이야기는 본 적이 없습니다... 지금 DJM 상황처럼... 미디어에 있는 사람들 중 그 누구도 팀 플레이를 실제로 보지 않는다고 말할 수는 없습니다... 그들은 그가 팀에 좋은 자산이었던 것처럼 이야기를 기반으로 하고 있습니다... 모든 것이 이상해 보입니다. 그리고 이 팀에 오면 비스듬한 논점들...그렇긴 하지만...와주셔서 감사합니다😁",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -6269,7 +6257,7 @@
       "body_en": "Pelicans a clown rn in a league with new lottery rules that have losing in the play-in tournament the same odds to get the #1 pick as finishing with the worst record in the league does. Celtics desperately need one more guy that can create his own offense whether it be getting to the FT line or creating his own shots and making them, as we saw vs houston and should know just by watching a game and viewing the roster on paper and knowing basketball and what it takes to win a championship.\nWith that being said, Mathurin signed with New Orleans in hopes to start or be 6MOY as he had a healthy offseason last year for the first time in many years, similar to PG this year, and was clearly the clippers best player in their miniscule run last season. He’s a guy who could have taken more money the clippers supposedly offered but he wasn’t willing to do it because he wanted to bet on himself in his agents terms to get a deal from $80-100M after a year in New Orleans, a second in a player option basically just insurance in case of another injury as he’s had plenty of.\nWith them trading Murray, maybe having to shell out a deal like Randle to Brooklyn just to get rid of his contract, and probably leaning towards trading Zion and Murphy as their value is decreasing game after game by their stats considering the pelicans have no pecking order or real system or usage in place, and everyone just chucks at will.\nDo the celtics pull off a HEIST of something like Harper and Dillon Mitchell for Bennedict Mathurin, or Derrick White and a 2030 Celtics 1st for Trey Murphy? Or even someone smaller like Harper and 2 2nds for Mathurin or Jones?",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "predw",
@@ -6305,7 +6293,7 @@
       "body_en": "3 straight losses by 30+ points, 5 losses in a row. Yet you expect fans to pay $35 parking, $12+ for a beer, $16 for cold chicken tenders and soggy French fries? Not to mention ticket prices for “good” seats aren’t worth the mediocre basketball being played. How much loyalty can a fanbase show to a whole team, coaching staff, and front office that don’t even show the bare minimum of moving forward\n*note: I don’t know exact prices but I’m pretty sure these are what I remember.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "팬도 거래를 요청할 수 있나요?",
@@ -6322,7 +6310,7 @@
       "status": "partial",
       "body_ko": "이 게시물에는 이전 Reddit에서 지원되지 않는 콘텐츠가 포함되어 있습니다.\n전체 게시물을 보려면 여기를 클릭하세요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "경기 후 스레드: 멤피스 그리즐리스(8-4), 뉴올리언스 펠리컨스(0-2) 패배, 142-111 | NBA | 2026년 11월 13일"
@@ -6337,7 +6325,7 @@
       "body_en": "Game Thread\nDenver Nuggets\nvs.\nNew Orleans Pelicans\nSCHEDULED\n· 07:00 pm ET\nBox Scores:\nNBA\nGAME SUMMARY\nVenue:\nSmoothie King Center, New Orleans, LA\nOfficials:\nUnavailable\nTeam\nQ1\nQ2\nQ3\nQ4\nTotal\nDenver Nuggets\n—\n—\n—\n—\n—\nNew Orleans Pelicans\n—\n—\n—\n—\n—\nThis post contains content not supported on old Reddit.\nClick here to view the full post",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [],
       "summary_en": [
         "This post contains content not supported on old Reddit."
@@ -6454,7 +6442,7 @@
       "body_en": "Dickhead",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "DJM의 이야기",
@@ -6469,7 +6457,7 @@
       "thumbnail": "https://external-preview.redd.it/4DqC3P3GKZvLESP9CPHBPxP4Wk399i2oItCX9eu90Uw.jpeg?width=640&crop=smart&auto=webp&s=e453744f4ed1781828b3327d1260672ab75b0781",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "[Charania] Dejounte Murray는 이번 시즌 New Orleans Pelicans에서 더 이상 출전하지 않습니다.\n머레이는 트레이드 요청이 만족될 때까지 자리를 비울 예정이다."
@@ -6483,7 +6471,7 @@
       "thumbnail": "https://preview.redd.it/mqte5k7muf1i1.jpeg?width=640&crop=smart&auto=webp&s=9bec31c32a945bd8a96cb3f17c6aaad8c49811f7",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "이 개자식은 자신의 거래 요청을 리트윗했습니다"
@@ -6497,7 +6485,7 @@
       "thumbnail": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "[Haynes] Phoenix Suns는 New Orleans Pelicans의 가드 Dejounte Murray에게 관심을 등록했으며 그는 상황의 변화를 모색하고 있다고 리그 소식통이 말했습니다."
@@ -6511,7 +6499,7 @@
       "thumbnail": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "[ShamsCharania] 뉴 올리언스 펠리컨스의 가드 Dejounte Murray는 프랜차이즈와의 거래를 원하고 있으며 그의 에이전트 Klutch Sports CEO Rich Paul과 팀 관계자는 일회성 올스타에 대한 결의안을 작성하기 시작했다고 소식통은 ESPN에 전했습니다."
@@ -6526,7 +6514,7 @@
       "body_en": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "[언더독] 디준테 머레이(발목)가 의심스러운 프라이데이로 하향됐다.",
       "comments": [
@@ -6615,7 +6603,7 @@
       "body_en": "In the midst of the roof collapsing on the franchise this is a funny ass thing to happen.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "디준트의 버너 노출🤣",
@@ -6630,7 +6618,7 @@
       "thumbnail": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "최근 붕괴 이후 펠리컨스는 국제적인 선수들을 많이 드래프트하는 방향으로 전환해야 합니까?"
@@ -6644,7 +6632,7 @@
       "thumbnail": "https://external-preview.redd.it/wiwN-Q6R8eW7NpG6Jl6knUuiATOlgdB8QMQLGO_CVOA.jpeg?width=640&crop=smart&auto=webp&s=55b83d80ea6f8d04cd48a185082ae245abbaf1dd",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "body_en": "",
       "comments": [
         {
@@ -6722,7 +6710,7 @@
       "processed_at": "2026-11-14T00:50:19.108971+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "리바운드를 잊어버린 Dejounte의 자세히 보기",
-      "content_error": "HTTP 404"
+      "content_error": "HTTP 429"
     },
     {
       "title": "Friday’s Starting Lineup",
@@ -6734,7 +6722,7 @@
       "body_en": "After today’s fiascos with DJM online, what are we expecting the starting lineup to look like tomorrow? Another game with DJM starting and Herb off the bench?\nPlace ya bets!\nI’m seriously hoping the Pels do something about DJM’s outburts tonight. It doesn’t matter if he was wrong or right in what he said, just the fact that he aired it out online was terrible. Hopefully the Pels do something about it, both at the office level and game time level.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -6833,7 +6821,7 @@
       "body_en": "The energy in New Orleans around Dejounte Murray is ‘fairly negative’",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -6894,7 +6882,7 @@
       "status": "partial",
       "body_ko": "이 게시물에는 이전 Reddit에서 지원되지 않는 콘텐츠가 포함되어 있습니다.\n전체 게시물을 보려면 여기를 클릭하세요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "게임 스레드: 멤피스 그리즐리스(7-4) vs 뉴올리언스 펠리컨스(4-8) 라이브 스코어 | NBA | 2026년 11월 13일"
@@ -7002,7 +6990,7 @@
       "status": "partial",
       "title_ko": "그리고 우리도 실제로 좋은 시즌을 보낼 거라고 생각했어요... 이제 우리는 4-8명이고 DJ들은 트위치에서 신랄한 마음을 잃었습니다. 곧 거래를 할 수 있었으면 좋겠습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7104,7 +7092,7 @@
       "status": "partial",
       "title_ko": "브루클린 네트의 트롤링을 당하는구나 맙소사",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7118,7 +7106,7 @@
       "status": "partial",
       "title_ko": "사람들이 이제 막 DJM이 트위터에서 위협적이라는 것을 깨닫는 것을 지켜보는 것",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -7174,7 +7162,7 @@
       "title_ko": "Dejounte가 자신의 행동에 대해 처벌을 받지 않는다면…",
       "body_ko": "그들이 이 사람에 대해 조치를 취하지 않고 그에게 몇 분씩 계속 먹이를 주지 않으면 무슨 말을 해야 할지 정말 모르겠습니다.\n그의 법정 밖에서의 장난은 이와 같은 bs를 게시한 후 즉시 삭제하는 사상 최고치를 기록했습니다.\n그는 자신이 하고 있는 일과 그것이 어떻게 보이는지 알고 있습니다. 실제로 조직에 똥을 싸고 자신의 명예를 훼손하려는 신비한 나쁜 배우들에 대해 간접적으로 징징대고 있습니다.\n\"환경의 변화\"를 요청했다면 가서 가져오세요.🤦‍♂️ 그리고 팀의 젊은 핵심이 리더십과 지도력을 찾고 있을 때 두 번의 끔찍한 손실과 플로어 양쪽 끝의 완전한 고장 직후에 이 타이타런 짓을 하는 것은 미친 짓입니다.\n친구는 좀 더 성장해야 하는데, 마법처럼 아이가 되지 않는다고 해도 지금은 너무 멀리 간 것 같아요.\n남은 작은 존경심도 사라졌습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7188,8 +7176,8 @@
       "status": "partial",
       "title_ko": "DJM이 게시한 ProPels 동영상 중 하나가 응답하고 있습니다. DJM은 Karlo가 O 리바운드를 얻을 수 있었을 때 3점을 기록하면서 즐겁게 돌아왔습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
-      "content_error": "HTTP 429",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "content_error": "HTTP 404",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
     {
@@ -7204,7 +7192,7 @@
       "title_ko": "DJM이 X를 붕괴시키고 있다",
       "body_ko": "Pro Pels Talk의 저스틴과 파이팅 ㅋㅋㅋ",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7220,7 +7208,7 @@
       "title_ko": "펠리컨은 농구에서 가장 큰 변칙적 존재이다",
       "body_ko": "나는 스포츠에서 이렇게 나쁜 선수, 코치, 프론트 오피스, 불운이 조합된 팀은 없다고 생각합니다.\n어디서부터 시작해야 할까요?\n예전에 AD가 있었을 때, 우리는 Tyreke나 Ryan Anderson과 같은 선수들이 우리 스타 선수의 공을 독식하고 있고 AD가 너무 소극적이라고 불평했습니다.\nDell Demps와 그의 나쁜 계약으로 시작하지 마십시오: Eric Gordon, Omer Asik, Ajincia, Solomon.\n부기 부상은 끔찍한 행운이었습니다.\n그런 다음 David Griffin과 그의 형편없는 계약으로 이동합니다. Favors, Melli, Bledsoe, Kira, Tony Snell, Garret Temple, Larry Nance, Josh Richardson, Devontae Graham, Hawkins 및 아마도 내가 잊어버린 그 이상일 것입니다.\n이제 시온으로 가보겠습니다.\n나는 \"스타\"에게 이런 일이 일어나는 것을 본 적이 없습니다.\n자이언은 차기 르브론이 될 것으로 예상됐다.\n하지만 알고 보니 그는 수동적이고 1차원적이며 최고의 선수로서 2번째 옵션이라는 것이 밝혀졌습니다.\n그의 경력의 대부분 동안 우리는 그의 게으름, 비행에 늦는 것, 과체중, 그의 양아버지가 요구하는 것과 같은 비전문성을 다루어야 했습니다.\n나는 그가 성장했고 헛소리를 버렸다는 점을 그에게 인정할 것입니다.\n하지만 그는 샷을 더 발전시켰어야 했다.\n그리고 앤서니 데이비스처럼 우리에게도 그에게 공을 주기를 거부하는 선수들이 있습니다.\nJoe Dumars는 절대로 고용되어서는 안되는 최악의 GM 중 한 명입니다.\n그는 90년대, 2000년대 농구시대에 갇혀있습니다.\n우리는 플레이어를 너무 오랫동안 유지하여 BI, Herb 등의 가치를 줄였습니다.\nGayle은 Pelicans 및 Saints와의 승리에 대한 관계에 관한 것입니다.\n나는 Dejounte 헛소리에 대해 말할 필요가 없다고 생각합니다.\n마지막으로, 저는 여러분 중 일부 \"팬\"에 대해 호언장담하고 싶습니다.\n펠리칸 팬들은 내가 농구에서 본 최악의 의견 중 하나를 갖고 있다.\n여러분도 금붕어에 대한 추억을 갖고 계시죠?\n마치 이전 시즌에 일어난 모든 일을 문자 그대로 잊어버린 것과 같습니다.\n똑같은 선수 명단이 있는데 왜 이번 시즌이 다를 거라고 생각하시나요?\n많은 분들이 Herb, BI, Jose, Larry Nance와 같은 플레이어에 대한 이상한 환상을 갖고 계십니다.\n사실, 그것은 여러분에게 달려 있었습니다. 나는 그들 모두가 여전히 여기에 있을 것이라고 장담합니다.\nJose는 작은 벤치 스파커였습니다.\n래리 낸스는 말 그대로 쓸모가 없었습니다.\nBI는 그렇지 않은 경우에도 최고의 옵션이 되기를 원했습니다.\n그리고 너희들은 또한 Herb Jones가 여전히 좋은 선수인 것처럼 과대평가하고 있어.\n그는 평균 6-3-1, 필드골 성공률 37%를 기록하고 있습니다.\nGayle과 마찬가지로 이곳의 팬들은 실제로 승리하는 것보다 느낌에 주로 관심을 갖습니다.\n그것이 내가 말해야 했던 전부이다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -7319,7 +7307,7 @@
       "title_ko": "Barkley의 발언과 어젯밤에 대한 지역 신문 보도 - Barkley는 수요일 ESPN의 \"Inside The NBA\"에서 \"뉴올리언스, 우리는 시애틀에 그 팀이 필요합니다\"라고 말했습니다.\n“내가 짐 싸는 걸 도와줄게.”",
       "body_ko": "뉴올리언스 펠리컨스는 프랜차이즈 정규 시즌 역사상 가장 일방적인 패배를 당하고 있었습니다.\n자말 모슬리 감독은 그의 팀이 수요일 밤 스무디 킹 센터에서 열린 브루클린 네츠와의 경기에서 월요일 밤 골든스테이트에서 138-87로 패했을 때 보여주지 못했던 강인함과 투지, 싸움으로 대응하는 것을 보고 싶었습니다.\nMosley는 자신이 찾고 있던 것과 비슷한 것을 얻지 못했습니다.\n펠리컨스가 네츠에 145-111로 패한 것은 이틀 전 역사적으로 좋지 않은 성적을 거둔 것과 사실상 구별할 수 없었습니다.\nNBA에서 두 번째로 적은 승리를 거두며 공동 출전한 네츠(3-8)는 시즌 최다 승점, 전반전(1회 83점), 쿼터 득점(2회 44점)을 경신했고, 일요일 로스앤젤레스 클리퍼스에 139-123으로 패한 것을 시작으로 최근 3경기에서 평균 140점을 내준 펠리컨스(4-8)가 허용한 최다 득점도 경신했다.\n모슬리는 \"매일 밤 높은 수준에서 방어하려는 의지와 욕구\"가 없다는 점을 언급하면서 \"많은 것들의 조합\"으로 인해 슬라이드가 발생했다고 말했습니다.\n브루클린 네츠의 포워드 줄리어스 랜들(30)이 11월 수요일 뉴올리언스의 스무디 킹 센터에서 열린 농구 경기 전반전에서 뉴올리언스 펠리컨스의 포워드 카를로 마트코비치(17)를 상대로 득점을 시도하고 있다.\n2026년 11월 11일.\n직원 사진: 소피아 거머\n소피아 거머\nMosley는 \"그들을 준비시키는 것이 내 일입니다. 그리고 일이 뜻대로 되지 않을 때에도 함께 묶일 수 있는 능력이기도 합니다.\"라고 말했습니다.\n허용 점수가 특히 우려스럽습니다.\n모슬리가 오프 시즌에 고용된 이유 중 하나는 올랜도의 감독으로서 5시즌 동안 NBA에서 더 나은 수비팀 중 하나를 이끌었던 그의 이력 때문이었습니다.\nMosley는 \"나는 지금 사람들에게 앉아서 감시하도록 하는 것이 내 일을 하는 것이 아닙니다\"라고 말했습니다.\n펠리컨스는 어린 시즌 두 번째로 4연패를 기록했으며, 둘 사이의 4연승을 압도했습니다.\n그들은 금요일 밤에 멤피스 그리즐리스를 개최하는 시즌 초반에도 Mosley가 팀의 행운을 위해 \"거대한\"이라고 불렀던 5경기 홈 스탠드의 두 번째 경기를 치릅니다.\nZion Williamson은 휴식을 위해 1경기 결장 후 돌아와 뉴올리언스 선수 중 시즌 최고인 29득점으로 펠리컨스를 이끌었습니다. Saddiq Bey는 15를 추가했습니다. Jeremiah Fears와 Jordan Poole은 각각 14개를 기록했습니다. 브라이스 맥고웬스는 11득점을 기록했다.\n윌리엄슨은 최근의 성과를 \"용납할 수 없다\"고 말했습니다.\n윌리엄슨은 \"선수, 코치, 모두가 하나의 단위로 혼자 있을 때 거울을 보며 '내가 팀을 위해 해야 할 일을 다 했나요?'라고 물어야 한다\"고 말했다. 이는 내부적으로 시작된다.\"\n트레이 머피 3세(무릎)와 트렌던 왓포드(발목)가 2경기 연속 결장했고, 베네딕트 마투린(엄지)도 결장했고 이브 미시(무릎)도 10경기 연속 결장했다.\n네츠(3-8)는 1쿼터 이후 14점 차로 앞서며 시즌의 가장 생산적인 공격 반이 끝날 무렵 17점으로 우위를 점했습니다.\n후반 들어 득점력은 주춤했지만 마진은 계속 커져 브루클린이 3쿼터 말까지 107-81로 앞서갔다.\nNets는 8명의 두 자릿수 득점자로 경기를 마쳤습니다.\n마이클 포터 주니어\nEgor Demin은 각각 22득점을 기록했습니다. 줄리어스 랜들(Julius Randle)은 17명을 기록했다. Moritz Wagner와 Noah Clowney는 각각 16개를 가지고 있었습니다. Day'Ron Sharpe는 15를 추가했습니다. Keon Ellis는 11득점을 기록했습니다. Danny Wolf는 10득점 11리바운드를 기록했습니다.\n펠리컨스는 경기 초반 4득점을 올렸지만 나머지 1쿼터 동안은 압도당했다.\n네츠는 바닥에서 61.5%의 성공률을 기록했고, 뉴올리언스를 페인트에서 24-10으로 앞질렀으며, 시즌 1쿼터에서 39-25로 앞서며 가장 높은 득점을 기록하며 경기를 마쳤습니다.\n브루클린의 공세는 2쿼터 내내 이어졌다.\n시즌 최고 득점을 기록한 후 83-66 리드를 유지했습니다.\n이번 시즌 Nets의 이전 최대 하프타임 리드는 5점이었습니다.\n그들은 바닥에서 57%, 3점슛에서 48.8%(41개 중 20개)를 성공시켰습니다.\n찰스 바클리\n뉴올리언스 펠리컨스가 경기 후 무엇을 해야 할지에 대한 생각을 숨기지 않았습니다.\n브루클린 네츠가 팀을 145-111로 압도했습니다.\n수요일 밤에.\n바클리는 \"뉴올리언스, 시애틀에는 그 팀이 필요하다\"고 말했다.\n수요일 '인사이드 더 NBA'\nESPN에서.\n“내가 짐 싸는 걸 도와줄게.”\n펠리컨스의 구단주인 게일 벤슨은 조만간 팀을 매각할 계획이 없다고 강조했습니다.\n협상이 진행 중입니다.\n스무디킹 센터를 리모델링하고 홈경기장 근처에 새로운 연습시설을 건립할 계획입니다.\n11월 11일 수요일 뉴올리언스의 스무디 킹 센터에서 열린 뉴올리언스 펠리컨스와 브루클린 네츠 간의 농구 경기 중 4쿼터 중반 관중들이 떠나고 있습니다.\n2026년 11월 11일.\n수요일의 패배는 뉴올리언스가 유망한 4연승에 이어 4연패였습니다.\n현재 팀은 4-8이다.\n그 기간 동안 Pelicans는 Nets에 34차, Golden State Warriors에 51차, Los Angeles Clippers에 16차로 패했습니다.\n펠리컨스의 포워드 자이언 윌리엄슨은 수요일 경기 후 기자회견에서 \"받아들일 수 없다\"고 말했습니다.\n“나도 말이 별로 없어요.\n용납할 수 없는 일입니다. 특히 [우리] 홈 코트에서는요?\n팬들은 이럴 자격이 없습니다.\n도시는 이것을 받을 자격이 없으며, 그들을 위해 더 나아지는 것은 우리에게 달려 있습니다.\n도시와 프랜차이즈 전체를 위해 더 나은 결과를 얻으십시오.”\n팀 부사장 Joe Dumars가 지난 시즌 26승 56패를 기록한 이후 선수 명단에 큰 변화를 주지 않았기 때문에 문제가 확대되고 있습니다.\nDumars는 기자회견에서 자신이 받은 제안이 방아쇠를 당길 만큼 충분하지 않다는 점을 암시함으로써 자신의 움직임 부족을 변호했습니다.\nDumars는 언론에 자신이 움직이기 위해 움직이고 싶지 않다고 반복했습니다.\n펠리컨스는 오후 7시에 스무디 킹 센터로 돌아옵니다.\n금요일에 NBA 컵 매치업에서 멤피스 그리즐리스를 개최합니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7335,7 +7323,7 @@
       "title_ko": "이전 게시물을 삭제했지만 이것이 2, 3게임 기간 동안 최악의 패배 마진임을 확인할 수 있습니다.",
       "body_ko": "역대 최악의 2게임 패배 마진\n뉴올리언스 펠리컨스\n역사는\n합산 포인트 85점\n, 설정\n2026년 11월 9일 및 11월 11일\n.\n[\n1\n,\n2\n]\n엄밀히 따지면\n허용되는 총 포인트\n승점차가 아닌 연패로 프랜차이즈 기록은\n289점\n, 에서 일어난 일\n2025년 4월\n.\n[\n1\n]\n최악의 2게임 패전 마진(포인트 차등)\n2026년 11월 9일(Golden State Warriors에서):\n분실\n138–87\n(프랜차이즈 기록인 51점 정규 시즌 패배).\n2026년 11월 11일(vs.\n브루클린 네츠):\n분실\n145–111\n(34점 패배).\n합산 합계:\n펠리컨스가 압도당했습니다.\n85점\n이 두 게임에 걸쳐.\n(이것은 또한 프랜차이즈 최악의 3게임 포인트 차이를 상쇄시켰습니다.\n-101\n11월 8일 LA Clippers에 대한 139-123 패배를 포함할 때).\n[\n1\n,\n2\n,\n3\n,\n4\n]\n2연패 시 허용되는 최다 득점\n2025년 4월 10일 (밀워키 벅스에서):\n분실\n136–111\n.\n2025년 4월 11일(vs.\n마이애미 히트):\n분실\n153~104\n(프랜차이즈 역사상 단일 게임에 허용되는 최대 포인트)\n합산 합계:\n득점한 상대\n289점\n이번 연속 경기에서 뉴올리언스와의 경기(합산 패배 마진은 74점)입니다.\n[\n1\n]",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7349,7 +7337,7 @@
       "status": "partial",
       "title_ko": "\"우리가 마침내 4연승을 거두고 몇 년 만에 처음으로 .500에 도달하고 10번째 시드에 들어갈 수 있었다니 믿을 수 없습니다. 확실히 누구도 망칠 수 없을 것입니다.\"",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7365,7 +7353,7 @@
       "title_ko": "그녀는 우리 12명 모두가 필요했어요",
       "body_ko": "그래, 내 말을 믿으세요. 우리는 시끄러울 이유가 없습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7381,7 +7369,7 @@
       "title_ko": "이번 시즌 펠리컨스가 단 한 번의 휴식 어드밴티지 게임을 가졌나요?",
       "body_ko": "휴식 중립과 휴식 불이익이 많지만, 상대보다 경기 전 쉬는 날이 더 많은 경기를 찾을 수 없습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7397,7 +7385,7 @@
       "title_ko": "자이언 포스트게임, 선수들에게 '거울 좀 보세요' 호소",
       "body_ko": "적어도 누군가는 똥을줍니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7413,7 +7401,7 @@
       "title_ko": "\"팬들은 이런 일을 당할 자격이 없습니다. 도시는 이런 일을 당할 자격이 없습니다.\" - 자이언 윌리엄슨은 당황스러운 연속 패배 후 펠리컨을 불렀습니다.",
       "body_ko": "Zion은 Pels가 2경기 연속 30+ 패배를 당하면서 그의 팀을 위해 강력한 말을 했습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -7644,7 +7632,7 @@
       "title_ko": "진심으로 지친 NOLA 팬",
       "body_ko": "아시다시피, 저는 경영진의 변화, 코칭의 변화(그리핀이 윌리 그린의 성공을 방해했다고 믿습니다)에 전적으로 찬성했고, 현재의 경영진의 거친 거래에 대해 회의적이지 않기 위해 최선을 다하는 편이었습니다.\n하지만 솔직하게 말해서 지난 몇 경기를 보고 나서 스스로에게 묻고 싶습니다. 우리 팀을 위해 뛰는 것이 정말 그렇게 나쁜 걸까요?\n일부 선수들이 실제로 팀에서 트레이드를 요청하고 있다는 소문을 들을 때, 선수들이 말 그대로 하룻밤에 30점씩 날려버릴 정도의 추진력이나 노력이 없고, 코치들은 로테이션에 대해 정말 의심스러운 결정을 내리고, 경영진은 뭔가를 하고 있습니다... 전혀 가스라이팅 경험이 아닙니다.\n이 사람들은 모두 어린이용 게임을 하고 챔피언십을 놓고 경쟁하기 위해 수백만 달러를 받습니다.\nTrey에 관해서는 그가 여기에 있고 싶지 않다는 것을 알 수 있습니다.\n자이온, 그는 훌륭하고 능력이 있지만 그에게 리더의 뼈대가 있다고는 생각하지 않습니다.\nDJM은 신 쓰레기입니다.\nHerb는 시작해야 하고 DQ와 Fears는 유망하지만 정말 어립니다.\n솔직히?\nDQ와 Fears는 팀에서 내가 실제로 여기에 있고 싶다고 느끼는 유일한 사람들입니다.\n전체적으로, 이 호언장담은 내가 깊은 사랑을 갖고 있고 완전히 괜찮은 도시를 여러 남자들이 당황하게 만드는 것을 보고 진심으로 실망한 표현일 뿐입니다.\n어쩌면 언젠가는 이 팀이 모든 것을 함께하게 될지도 모르지만, 그때까지는 해마다 실망을 겪을 수밖에 없습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7660,7 +7648,7 @@
       "title_ko": "우리는 재건축에 대해 흥분조차 할 수 없습니다",
       "body_ko": "이 팀이 일을 폭파해야 한다는 것은 매우 분명했습니다. 우리가 두려워하는 것이 무엇인지 확인하고 Queen + 비축 자산을 확인하세요.\n이상적인 세계에서는 이것이 흥미로울 수 있지만 Gayle Benson은 역대 최악의 프론트 오피스를 구축했습니다!!!!!\n모든 유형의 무역 자산에 대해 올바른 유형의 가치를 얻기 위해 Dumars와 그 광대를 신뢰할 수 있는 방법은 전혀 없습니다.\n2019년 AD가 거래를 요구한 후 우리는 합법적인 NBA 프랜차이즈처럼 운영되기 시작하겠다고 약속했습니다.\n7년이 지난 후에도 우리는 여전히 기본적으로 최악의 상황을 겪고 있습니다. 프론트 오피스, 경기장, 유니폼, NBA의 명단 구성 및 출석.\n당신은 AD 트레이드, Pels 12 상황 및 Suns 시리즈 동안 이 팀을 위해 죽을 준비가 된 팬층과 도시를 가지고 있었고 당신은 우리를 너무 심하게 무너뜨려서 우리조차도 더 이상 이 팀에 대해 신경 쓸 수 없습니다.\n터널 끝에는 빛이 없다…",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7674,7 +7662,7 @@
       "status": "partial",
       "title_ko": "Dejounte Murray: 😂😂😂😂😂😂😂😂😂😂😂😂😂😂 From what’s going on INSIDE This sounds like someone hit you to say this!!\n\"사보타주\"는 진짜입니다!!!!!",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7690,7 +7678,7 @@
       "title_ko": "또 눈치채신 분 있나요?",
       "body_ko": "3쿼터 중반 우리가 30득점을 기록했을 때 AD와 Joel은 댈러스에서 엉뚱한 일이 벌어졌을 때 Nets가 어떻게 대응했는지 논의하고 있었고 Pelicans는 전반전에 50득점을 기록한 뒤 83득점을 내줬습니다.\nJamal Mosley는 우리 아나운서 바로 앞에 서서 AD가 그의 큰 목소리로 말하는 것을 확실히 듣고 있었습니다.\n나는 AD가 요점을 전달하려고 노력하고 있는지 궁금했습니다. (그가 이를 인식하지 못한 것은 아니지만 코칭 관점에서는 아무런 변화도 없었으며 우리는 무표정하게 나왔습니다.)\n다른 사람이 흥미롭다고 생각합니까?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7705,7 +7693,7 @@
       "status": "partial",
       "title_ko": "경기 후 스레드: 브루클린 네츠(3-8), 뉴올리언스 펠리컨스(4-8), 145-111 패배 | NBA | 2026년 11월 11일",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -7799,7 +7787,7 @@
       "status": "partial",
       "title_ko": "더 쉬워지지는 않습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7813,7 +7801,7 @@
       "status": "partial",
       "title_ko": "Jamahl Mosley는 펠리컨이 '입에 두 번 맞았다'고 말했으며 이제 그들의 응답을 기다리고 있습니다",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7827,8 +7815,8 @@
       "status": "partial",
       "title_ko": "D*jounte",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
-      "content_error": "HTTP 404",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
     {
@@ -7841,7 +7829,7 @@
       "status": "partial",
       "title_ko": "4쿼터 중반 조엘 마이어스(Joel Meyers):",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -7854,7 +7842,7 @@
       "thumbnail": "https://external-preview.redd.it/ano0dHQ2eWFrMjFpMf2cExGeNpJtP6TrPeFhvDL6vCmr-4tklGG7SeIjJoaK.png?width=640&crop=smart&auto=webp&s=4cb2e04476fd5fa22f456afa804cd53f9fcab15f",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "body_en": "",
       "comments": [
         {
@@ -7937,7 +7925,7 @@
       "body_en": "I’m playing the National Anthem tonight for Veterans Day.\nI would love a screen grab or video from inside SKC of the Anthem. If you can help, please do.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "네츠 게임",
@@ -8048,7 +8036,7 @@
       "body_en": "***claimed!\nSeason ticket holder too mad to go tonight, even if we do win. 2 tickets, section 315 aisle seats. Free to a good home.\nAs an added bonus, there’s an 70-80 year old man who sits near us every game who hates DJM more than anyone on this earth. You too can hear him scream “get the ball, he gonna lose it” and “he gonna miss” all game long.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "오늘 밤 브루클린 경기 무료 티켓",
@@ -8063,7 +8051,7 @@
       "thumbnail": "https://preview.redd.it/v3qbxp0y701i1.png?width=640&crop=smart&auto=webp&s=7ca84cff5cfb866160c1b969c06f0c4a20ab1ef6",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "크리스 폴은 1999~00년부터 2025~26년까지 24세 이하의 NBA 시즌에서 게임당 가장 높은 어시스트를 기록했습니다(2007~08년 11.6, 58+ 게임)."
@@ -8111,7 +8099,7 @@
       "body_en": "Downvote me if you want... but a statement needs to be made. Too ignorant to sit DJM indefinitely and start Herb. I was offered lower bowl tickets. Told them no. Why spend hundreds on parking, gas, food, drinks... to leave frustrated.\nGames Herb Jones Started\nDate\nOpponent\nResult\nPoints\nMinutes\nOct. 29, 2026\nSacramento Kings\nW 132-120\n16\n32\nOct. 31, 2026\nAtlanta Hawks\nW 121-99\n11\n25\nNov. 2, 2026\nMemphis Grizzlies\nW 135-134\n9\n28\nNov. 4, 2026\nUtah Jazz\nW 120-113\n2\n37\nRecord when Jones started: 4-0.\nGames Dejounte Murray Started\nDate\nOpponent\nResult\nPoints\nMinutes\nOct. 21, 2026\nIndiana Pacers\nL 123-120\n23\n34\nOct. 23, 2026\nUtah Jazz\nL 120-119\n16\n30\nOct. 24, 2026\nDenver Nuggets\nL 141-135\n22\n35\nOct. 28, 2026\nDenver Nuggets\nL 104-91\n10\n30\nNov. 4, 2026\nUtah Jazz\nW 120-113\n20\n45\nNov. 6, 2026\nMinnesota Timberwolves\nL 115-109\n7\n35\nNov. 8, 2026\nLA Clippers\nL 139-123\n6\n28\nNov. 9, 2026\nGolden State Warriors\nL 138-87\n12\n18\nRecord when Murray started: 1-8.\nOnly overlapping game that we won was Utah. This is wild. I cannot fathom why we continue to do this. Starting him isn't building any trade value.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "오늘 밤 SKC가 비어 있기를 바랍니다",
@@ -8127,7 +8115,7 @@
       "body_en": "Is he going to get suspended by the team or benched?",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "Butt_Snorkler_Elite",
@@ -8304,7 +8292,7 @@
       "thumbnail": "https://preview.redd.it/kdzvwdq8sv0i1.jpeg?width=140&height=140&crop=1:1,smart&auto=webp&s=9516129b262c7a644236439a7ad933eef5e9d01a",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "프랜차이즈에는 스타가 있습니다.\n스타는 거의 그리워하지 않습니다.\n프랜차이즈는 스타가 더 이상 득점할 수 없을 때까지 득점을 시도하도록 허용하지 않습니다."
@@ -8406,7 +8394,7 @@
       "body_en": "what was that about lol. i mean i understand the frustration but i wonder if anything will come of it. i haven’t seen anyone else mention it but i thought it was funny lmao",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "Defvac2",
@@ -8491,7 +8479,7 @@
         "내 말은, 좌절감을 이해하지만 그로 인해 어떤 일이 일어날지 궁금합니다.",
         "다른 사람이 언급하는 걸 본 적은 없지만 재미있다고 생각했어요 ㅋㅋㅋ"
       ],
-      "content_error": "HTTP 429"
+      "content_error": "HTTP 404"
     },
     {
       "title": "I’m just going leave this here",
@@ -8502,7 +8490,7 @@
       "thumbnail": "https://preview.redd.it/qjwxy976us0i1.jpeg?width=640&crop=smart&auto=webp&s=155e1db269fecc30122f52a63c1758f7a21408db",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "난 그냥 여기 두고 갈래"
@@ -8517,7 +8505,7 @@
       "body_en": "This 2 PG on the floor at the same time is proving not to be a good idea for the team…if DJM is going to be here at least rotate their starts and put The Herbert Keshawn Jones in the starting lineup….starting them both seems to be doing them,the team & fans a disservice…don’t know if it’s a coach Mal call or coming from Joe…but I know they’ve seen the obvious difference when DJM was out…& do something with Jordan Poole while we at it.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "Fears와 DJM 중 하나를 선택하세요.",
@@ -8565,7 +8553,7 @@
       "status": "partial",
       "title_ko": "경기 후 스레드: 골든스테이트 워리어스(8-3), 뉴올리언스 펠리컨스(4-7), 138-87 패배 | NBA | 2026년 11월 9일",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-15T17:58:31.214498+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -10205,7 +10193,7 @@
       "thumbnail": "https://preview.redd.it/62t4kygauzzh1.jpeg?width=640&crop=smart&auto=webp&s=f5dead015fb3aad161d529906d8c53a0b1b5a601",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "놀라에서 펠리컨을 봤어요",
       "body_en": "",
@@ -10262,7 +10250,7 @@
       ],
       "summary_en": [],
       "processed_at": "2026-11-12T01:08:31.726461+00:00",
-      "content_error": "HTTP 429"
+      "content_error": "HTTP 404"
     },
     {
       "title": "6MOTY 👀",
@@ -10273,7 +10261,7 @@
       "thumbnail": "https://external-preview.redd.it/YnVtNm9maHV4d3poMfbigeFq2Il0rqIoFsCsryDKIEu12kx3HwYj6Lva5RYM.jpeg?width=640&crop=smart&auto=webp&s=46d039da5f02ddf3b0f601798cf15643c7d83352",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "body_en": "",
       "comments": [
         {
@@ -10300,7 +10288,7 @@
       "body_en": "Game Thread\nMinnesota Timberwolves\nvs.\nNew Orleans Pelicans\nFINAL\n— 115 - 109\nBox Scores:\nNBA\nGAME SUMMARY\nVenue:\nSmoothie King Center, New Orleans, LA\nOfficials:\nAaron Smith, Simone Jelks, James Williams\nTeam\nQ1\nQ2\nQ3\nQ4\nTotal\nMinnesota Timberwolves\n27\n30\n20\n38\n115\nNew Orleans Pelicans\n30\n21\n28\n30\n109\nThis post contains content not supported on old Reddit.\nClick here to view the full post",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "drwatsonlll",
@@ -10471,7 +10459,7 @@
       "title_ko": "2024년 11월 이후 처음으로 .500을 기록했습니다.\n모슬리에게 신용을 좀 줘야지",
       "body_ko": "2024년 11월 이후 펠리컨스가 최소 .500을 기록한 것은 이번이 처음이라는 것이 놀랍습니다.\n평균 기록도 없이 2년이 넘었습니다.\n우리는 그것을 겪었습니다 😂\n나는 초기에 Mosley에 대해 매우 비판적이었습니다. 회전, 게임 후반 실행, 특히 그가 Herb Jones를 사용하는 방식이었습니다.\n하지만 상황이 안 좋을 때 그를 비난하려면 상황이 좋아지면 그에게 공을 돌려야 합니다.\n최근 그와 이 팀은 정말 눈에 띄게 나타났습니다.\n이번 기간 동안 수비는 훌륭했고, 우리는 실제로 아슬아슬한 경기에서 승리할 수 있는 방법을 찾고 있습니다.\n지난 3년 동안 우리가 게임을 마무리하기 위해 얼마나 애썼는지 생각하면 그것이 아마도 나에게 가장 고무적인 부분일 것입니다.\n그들은 견고하고 연결된 팀처럼 보이기 시작했습니다.\nTrey가 돌아오고 Dejounte도 다시 합류하면 금요일에 로테이션이 어떤 모습일지 궁금합니다.\nMosley가 Dejounte를 벤치에서 데려왔나요?\n누가 마감 회의록을 얻나요?\n우리는 볼 것이다.\n아직 시즌이 많이 남았지만 0-4에서 4-4로 가는 것은 정말 기분이 좋습니다.\n마침내 .500으로 돌아와서 반가워요.\n계속 진행합시다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -10485,7 +10473,7 @@
       "status": "partial",
       "title_ko": "+/- 리그 선두와 각각의 기록",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -10576,7 +10564,7 @@
       "title_ko": "후반 DQ는 어젯밤에 요리를 했어요 🍛",
       "body_ko": "나는 DQ를 좋아하는데 그가 어젯밤에 요리를 했을 때 마침내 Z가 야수 모드로 갈 수 있는 기회가 열렸습니다.\n나는 배심원들이 동시에 두 사람을 동시에 바닥에 두는 것을 알고 있지만 숫자를 보지 않고도 어젯밤에 최선을 다한 것 같았습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -10609,8 +10597,8 @@
       "title_ko": "군중 속에서 만료된 시간이 아닌 게임 승자에 대한 나의 견해",
       "body_ko": "촬영 직후에도 사람들이 출구로 향하기 시작했어요 ㅋㅋㅋ",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
-      "content_error": "HTTP 404",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
     {
@@ -10625,7 +10613,7 @@
       "title_ko": "레트로!",
       "body_ko": "u/레트로펠\n당신을 여기로 다시 데려오려면 어떻게 해야 하나요?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -10639,7 +10627,7 @@
       "status": "partial",
       "title_ko": "이 팀은 우리에게 평생 심장약을 공급할 의무가 있습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -10837,7 +10825,7 @@
       "title_ko": "허브는 필수",
       "body_ko": "허브를 사용하지 않기에는 공격적인 옵션이 너무 많습니다.\n이상적으로는 trigga trey, big z 및 Herb에 집중하고 싶습니다.\n하지만 트레이가 정말로 거래되고 있다면, saddiq, 두려움과 여왕은 공격 옵션이 너무 많아서 어떤 라인업에서든 허브를 어딘가에 연결해야 합니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -10934,7 +10922,7 @@
       "status": "partial",
       "title_ko": "유타에서 온 그 팀",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -10949,7 +10937,7 @@
       "status": "partial",
       "title_ko": "게임 후 스레드: 뉴올리언스 펠리컨스(4-4), OT에서 유타 재즈(1-7), 120-113 패배 | NBA | 2026년 11월 4일",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -11194,7 +11182,7 @@
       "body_en": "Zion has the best FG% of anyone getting 16 PPG- .\n636.\n(21.3)\nAnd no one else is in his league.\nHe even has the best EFG% and TS%.\nNow account for all the times he was hacked with no call. Instead of a missed FGA, Zion gets 2 FTA (and a handful of extra and-1's). His \"efficiency\" would be off the charts, at more like 25PPG.\nNow put some of best opposing defenders who pile on him every night into early foul trouble- maybe he gets to 30PPG, because it's a virtous cycle.\nJust look at the scoring \"virtues\" of SGA, Luka, Brunson, Giannis...the great charity stripe merchants of the NBA. (Giannis arguably creates a lane with leading reckless elbows- he does get fouled a lot...though still not as often as Zion by percentage.)\nCall the hacks, reach-ins, and blocking fouls\nfairly\nand Zion may get 30 PPG...\nwith .700 FG%.\nAt that rate he starts to approach his FT%. You must then double him outside like they do to KD, making easy money for teammates.\nIf you don't foul or double Zion he will score the ball...on just about anyone...because he is too fast for a big man and too strong for anyone his length or smaller. \"All\" he shoots is dominant-hand layups. He has finally added a changeup every once in a while to keep the hitters honest.\nBernard King had a very limited bag also- never shot a 3 and didn't dunk much. Anyone who thinks his game was dull was not there. It was predictable- everyone in the building knew Bernard wanted to pull up for a line drive or spin by left or right- including the 5 men on defense.\nThat's what made it so thrilling. The awesome efficiency, at volume. King never once flopped, pushed off, or baited. That would have been beneath him as Brooklyn-born-and-bred basketball royalty. He wanted to beat you by the book. (But he did have the sold out crowd at MSG at full blast to make sure the refs saw what we purists did.)\nNate Diaz beat Connor McGregor with\nthe left jab-\nthe most basic punch in boxing...the most basic of the combat sports. Unstoppable. It was beautiful.\nIf you don't appreciate the beauty of watching Zion Williamson drive for lefty layups 20 times a game- the easier the finish the better- kindly demand that they trade him (or let them relocate the franchise).. It won't last past 30 even if he gets chiseled.\nBut if he stays you need to get on the refs...much, much louder. It will probably encourage him to score even more- like it did Bernard.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "나는 심지어 펠리컨의 후원자로 추정되는 이들로부터의 무례함에 너무 지쳤습니다.\n이것을 읽고 Mr.\nWilliamson은 다른 NBA 득점자들이 매일 밤 받는 스타 휘슬을 받았습니다.",
@@ -11242,7 +11230,7 @@
       "body_en": "People were crying all summer about how we don't have a center. Well karlo and DQ looked pretty damn dominant last night and Missi was looking like a beast before he got hurt. Our problems lie elsewhere.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "아니 센터!!",
@@ -11259,7 +11247,7 @@
       "status": "partial",
       "body_ko": "이 게시물에는 이전 Reddit에서 지원되지 않는 콘텐츠가 포함되어 있습니다.\n전체 게시물을 보려면 여기를 클릭하세요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "게임 스레드: 유타 재즈(1-6) 대 뉴올리언스 펠리컨스(3-4) 라이브 스코어 | NBA | 2026년 11월 4일"
@@ -11298,7 +11286,7 @@
       "status": "partial",
       "title_ko": "DQ는 Edey를 잠들게 하고 AD를 웃게 만든다",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -11384,7 +11372,7 @@
       "title_ko": "전자레인지 DQ?",
       "body_ko": "지난 몇 경기 Derik Queen은 벤치에서 나와 빠르게 수치를 올렸습니다. 그와 Zion은 밤낮으로 가장 일관된 모습을 보여주었습니다. 이 작은 연속 기록에 누가 없더라도 저 역시 마찬가지입니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -11400,7 +11388,7 @@
       "title_ko": "OT에서 중거리 슛을 하는 Z",
       "body_ko": "드디어 일관성 있는 점퍼를 개발해주세요👍🏻",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -11448,7 +11436,7 @@
       "title_ko": "다들 잘 지내요",
       "body_ko": "나는 말벌 팬이지만 너희들이 내가 생각했던 것보다 더 낫다는 것을 인정해야 한다.\n그래도 나는 당신의 방송 전체에 음악, 아나운서, 분위기를 엿먹이기 때문에 행복합니다.\n포스트시즌도 잘되길 바라지만 허브를 더 많이 활용해주세요.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -11691,7 +11679,7 @@
       "body_en": "Best believe I was in section 112 behind the pels bench during the Denver game giving the coach an earful for disrespecting Herb w 17 mpg and 0 starts for ZERO DUBS.\nBETTER RECOGNIZE WHO BEEN HERE😤\nLETS GO PELS #NotOnHerb🔒",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "Herb의 이름을 존중한 이후: 3 HERB STARTS (28 mpg) 3DUBS",
       "body_ko": "내가 덴버 경기 중 펠스 벤치 뒤 섹션 112에 있었고 코치가 Herb를 17mpg로 무례하게 여기고 ZERO DUBS에서 0번의 선발 출전을 한 것에 대해 귀를 기울였다고 생각합니다.\n누가 여기에 왔는지 더 잘 인식하세요😤\nPELS 가자 #NotOnHerb🔒",
@@ -11771,7 +11759,7 @@
       "thumbnail": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "멤피스와의 경기에서 펠리컨스의 선발 센터로 활약한 카를로 마트코비치: 25득점, 6리바운드, 3득점 5-8"
@@ -11785,7 +11773,7 @@
       "thumbnail": "https://preview.redd.it/qcxn9m00obzh1.jpeg?width=640&crop=smart&auto=webp&s=d402e1b1691b026aed1701e4c782ad458a4635ee",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "이 사람을 숨긴 지 얼마나 됐나요?!??",
       "body_en": "",
@@ -11965,7 +11953,7 @@
       "body_en": "I got excited and had to post it",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "후방용",
       "body_ko": "신나서 포스팅하게 됐어요",
@@ -12027,7 +12015,7 @@
       "body_en": "We again had a shit 4 quarter... but hey, at least we fought off a close game. Sidenote, why tf is ty jerome.... ty jerome???",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "드디어 괜찮은 게임에서 승리했습니다",
@@ -12042,7 +12030,7 @@
       "thumbnail": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "무패한 사람 누구???",
       "body_en": "",
@@ -12090,7 +12078,7 @@
       "body_en": "PSLF FLOCK UP",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "레트로하자",
@@ -12181,7 +12169,7 @@
       "body_en": "Why do we try so hard to loose these games? We were up by like 8 with a minute and a half and had no strategy to close out. We need to close these games out and stop missing shots at the end.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "3연속!!!",
       "body_ko": "우리는 왜 이 게임을 잃으려고 그토록 열심히 노력하는 걸까요?\n우리는 1분 30초 만에 8시쯤 일어났고 마무리할 전략이 없었습니다.\n우리는 이 게임을 종료하고 마지막에 누락된 샷을 막아야 합니다.",
@@ -12277,7 +12265,7 @@
       "thumbnail": "https://external-preview.redd.it/d2puOWxyMDFqYnpoMYxf3qBVfISaqtI7cTohsOJBSviv8zv7qot6PDDjqCWx.png?width=640&crop=smart&auto=webp&s=48fb552b35d92105b432d662c8870b8f65c9fe7c",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "무패 노모'.\n바베큐 치킨!"
@@ -12291,7 +12279,7 @@
       "thumbnail": "https://preview.redd.it/f98tqsk0jbzh1.jpeg?width=640&crop=smart&auto=webp&s=96dab6be1dbc1101f05c9133b2b164a6a15c31c5",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "모두 여기로 오세요. 우리가 승리했습니다!!!"
@@ -12306,7 +12294,7 @@
       "body_en": "Post Game Thread\nNew Orleans Pelicans\nvs.\nMemphis Grizzlies\nFINAL\n— 135 - 134\nBox Scores:\nNBA\nGAME SUMMARY\nVenue:\nFedExForum, Memphis, TN\nOfficials:\nTony Brothers, Ed Malloy, Italo Araujo\nTeam\nQ1\nQ2\nQ3\nQ4\nOT\nTotal\nNew Orleans Pelicans\n34\n25\n41\n24\n11\n135\nMemphis Grizzlies\n31\n31\n33\n29\n10\n134\nThis post contains content not supported on old Reddit.\nClick here to view the full post",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "게임 후 스레드: 뉴올리언스 펠리컨스(3-4), OT에서 멤피스 그리즐리스(6-1), 135-134 패배 | NBA | 2026년 11월 2일",
       "comments": [
@@ -12401,7 +12389,7 @@
       "body_en": "Karlo's Corner reminds me of the Corner Boys. I know that one of the corner boys was Dante Cunningham. Who were the others? How many games did it last?",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "코너 보이즈를 기억하며",
@@ -12477,7 +12465,7 @@
       "status": "partial",
       "title_ko": "DJM은 멤피스로 날아갔다가 떠났습니다 💀",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -12653,8 +12641,8 @@
       "body_en": "In 59 minutes so far this season together on the court, Zion and DQ have a net rating of 7.35.\nHave the coaching staff figured it out? Too small a sample size to judge?\nThoughts?\nhttps://www.pbpstats.com/wowy-combos/nba?TeamId=1610612740&Season=2026-27&SeasonType=Regular%2BSeason&PlayerIds=1629627,1642852",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
-      "content_error": "HTTP 429",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "content_error": "HTTP 404",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "지금까지 Zion과 DQ가 함께 코트에 있었던 시간입니다.\n내가 이 글을 읽고 있는 게 맞나요?",
       "body_ko": "이번 시즌 현재까지 코트에서 함께한 59분 동안 Zion과 DQ는 순 평점 7.35점을 기록했습니다.\n코칭스태프는 알아냈나?\n판단하기에는 표본 크기가 너무 작습니까?\n생각?\nhttps://www.pbpstats.com/wowy-combos/nba?TeamId=1610612740&Season=2026-27&SeasonType=Regular%2BSeason&PlayerIds=1629627,1642852"
@@ -12916,7 +12904,7 @@
       "body_en": "Dejounte Murray needs to swallow his pride and accept that he has to come off the bench while playing with the Pelicans.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "그리즈를 상대로 기회를 얻으려면 허버트 키숀 존스가 선발로 나서야 합니다.",
@@ -13020,7 +13008,7 @@
       "body_en": "That was a fun ass game to watch for once.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "AD가 과장된 Trey Alley Oop",
@@ -13036,7 +13024,7 @@
       "body_en": "View Poll",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "timmy1602",
@@ -13249,7 +13237,7 @@
       "body_en": "to whatever happened with the ejections tonight? Plz n thx.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "누구든지 링크 가져왔어",
@@ -13389,7 +13377,7 @@
       "body_en": "Hilarious sound bite from Zion. That said Zion’s not wrong, the offensive player fully extended his arm (foul) and then hid it behind Zion to create the contact.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "Zion은 Scott Foster에게 파울에 동의하지 않는다고 말했습니다.",
       "body_ko": "Zion의 재미있는 사운드 바이트.\n자이온이 틀린 게 아니라는 말에 공격수는 팔을 완전히 뻗은 뒤(파울) 자이온 뒤에 숨겨 컨택을 만들어냈다.",
@@ -13672,7 +13660,7 @@
       "body_en": "View Poll",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "판타지 드래프트에서 펠리컨스 선수를 한 명만 보호할 수 있다면 누구를 보호하시겠습니까?",
       "body_ko": "설문조사 보기",
@@ -13909,7 +13897,7 @@
       "title_ko": "킹스는 라이벌과 가장 가까운 존재",
       "body_ko": "그게 왕이 우리의 라이벌이라는 것뿐이야 나도 알아 하지만 그 게임은 뭔가 의미가 있어",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -14018,7 +14006,7 @@
       "title_ko": "적어도 킹스 팬들은 자신의 비참함을 비웃을 수 있습니다 😂",
       "body_ko": "킹스 팬들은 마일리 사이러스를 패러디했습니다.\n레킹볼\n우리에게 패배를 포함하여 0-5를 시작한 후.\n스무디킹 센터의 분위기가 부족한 것도 촬영에 성공했습니다.\n정말 재밌네요.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -14034,7 +14022,7 @@
       "title_ko": "펠리컨스 등급: Fears와 Jones가 뉴올리언스를 첫 승리로 이끌었습니다.",
       "body_ko": "https://www.si.com/nba/pelicans/onsi/pelicans-grades-fears-and-jones-led-new-orleans-to-first-win-01m65e49xw5z\n예레미야는 두려워한다: A\n허브 존스 : A\n자이언 윌리엄슨: A-\n트레이 머피 III: B+\n카를로 마트코비치: B\n벤치: B+",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -14365,7 +14353,7 @@
       "status": "partial",
       "title_ko": "모두 배너를 걸어주세요!",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -14454,7 +14442,7 @@
       "status": "partial",
       "title_ko": "뉴올리언스 펠리컨스가 농구 경기에서 승리했습니다!!!!!!!!!",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -14468,7 +14456,7 @@
       "status": "partial",
       "title_ko": "많은 것 중 첫 번째!!",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -17211,7 +17199,7 @@
       "title_ko": "평생 팬으로서 개인적인 생각입니다.",
       "body_ko": "저는 기본적으로 2012년 7살 때부터 평생 펠리컨스 팬이었습니다.\n우리 가족이 영국 팬이었고, 제가 농구를 접한 사람이 앤서니 데이비스였기 때문입니다.\n펠리컨은 제가 농구를 사랑하게 된 계기가 되었고, 아직도 데이비스와 홀리데이 펠리컨의 추억을 발견했습니다.\n즈루는 지금까지 제가 가장 좋아하는 전형을 주었습니다.\n밀웨이크와 LA로 트레이드해 새 팀을 꾸렸을 때 나는 정말 희망적이었다.\n그 이후로 우리가 가장 멀리 만든 것은 첫 번째 라운드 스윕이었습니다.\n시온은 망했습니다.\n팀이 게임을 끝낼 수 없습니다.\n우리 수비가 눈에 띄게 좋아졌음에도 불구하고 여전히 열악하지만 아직 시즌 초반이라 기대가 된다.\n이 모든 것을 말하면서 나는 마음을 굳혔고 펠리컨스 팬이 되는 것을 결코 멈추지 않을 것이라고 생각합니다.\n저는 이 도시와 아무런 관련이 없지만 제가 가장 좋아하는 농구 추억은 이 팀과 연결되어 있습니다.\n그들은 엉덩이일지도 모르지만 그들은 우리 엉덩이입니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -17310,7 +17298,7 @@
       "title_ko": "모피 전설!",
       "body_ko": "내 아내는 진짜 주부 팬이고 나는 보통 멍하니 있지만 올려다보고 이것을 보고 그녀가 멈추게 만듭니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "RooflessReAnthony",
@@ -17389,7 +17377,7 @@
       "status": "partial",
       "title_ko": "이거 정말 재미있을 것 같아요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -17481,7 +17469,7 @@
       "title_ko": "예, 우리는 0-3이고 3개 모두 피할 수 있는 손실이었습니다… 그러나!!!!!!",
       "body_ko": "Zion은 큰 성공을 거두었고, DJM은 맹활약했고, Trey는 마침내 좋은 경기를 펼쳤고, SADDIQ BEY, Mathurin은 좋은 경기를 펼쳤습니다.\n우리는 조각을 가지고 있습니다.\n우리는 너무 가깝습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -17634,7 +17622,7 @@
       "status": "partial",
       "title_ko": "도로에서 2점 차이로 멈춰야 하며, A) 즉시 전 1군 수비 선수와 플레이하거나 B) 1군 수비 선수를 모두 벤치에 남겨 두어야 합니다.\n허브 존스는 16분 소요됩니다.\n#FreeHerb #NotOnHerb",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -17697,7 +17685,7 @@
       "title_ko": "초기 시즌 cleaningtheglass.com 순 평가",
       "body_ko": "풀 +22.8\n허브 +13.5\n칼 +12.9\n+12.3과 같습니다.\n퀸 +12.0\n자이언 +11.4\n디안드레 -2.1\nDJM -4.7\n트레이 -5.7\n두려움 -14.4\n그림 -15.1\n미스 -15.2",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -17787,7 +17775,7 @@
       "title_ko": "4번째 마이너스 34",
       "body_ko": "3경기를 통해 펠리컨스가 4회에서 총 34점 차로 앞섰습니다.\nZion과 나머지 팀원들은 내가 본 선수들 중 가장 목이 막히고 가장 무능한 선수들이다.\n펠과 같은 게임을 질식시킬 수 있는 팀을 기억하는 사람이 있나요?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -17898,7 +17886,7 @@
       "title_ko": "펠스 너게츠 게임에 대한 생각",
       "body_ko": "나쁜 비트, 그리고 더 나쁜 것은 직접 경험해야 한다는 것입니다.\n우리는 구축할 수 있는 훌륭한 부분이 있다고 생각하지만 명확한 첫 번째 옵션은 없습니다.\n우리는 여전히 경기를 마무리하기 위해 애쓰고 있는데, 이는 잘못된 코칭에서 비롯된 것이라고 생각합니다.\n개인적으로 이제는 자이언에서 벗어나 리그 전반에 걸쳐 또 다른 첫 번째 옵션을 위한 트레이드 패키지를 구축해야 할 때라고 생각합니다.\n경기가 끝난 후 두 번의 끔찍한 턴오버로 인해 연장전까지 갈 수 있는 기회가 생겼습니다.\n적어도 뉴올리언스 스포츠로 인해 주류 판매가 증가하고 있습니다.\n건배.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -17955,7 +17943,7 @@
       "title_ko": "더 이상 Herb를 플레이하지 않는데 무슨 상관이 있나요?",
       "body_ko": "https://preview.redd.it/w11as6b5jjxh1.png?width=1699&format=png&auto=webp&s=ee1826350f6278948b3762101a314c1c0d3cce66",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -17971,7 +17959,7 @@
       "title_ko": "펠스는 여전히 나쁘다",
       "body_ko": "덴버에 대한 이번 손실은 불행히도 펠리컨의 경험에 딱 맞는 예입니다.\n어떻게 수비하고, 리바운드하고, 농구를 관리하는 방법을 완전히 잊어버리고 어떻게 지속적으로 3쿼터의 공을 칠 수 있는지 짐작하기 어렵습니다.\n사람들은 4쿼터가 팀이 최고의 공을 펼칠 때라고 상상하고 싶습니다. 공격에 크런치 타임 세트/액션을 실행하여 계속 움직이고 비-iso적인 모습을 생성하고, 남자에게 달려가거나 상대 최고의 선수의 손에서 공을 빼내기 위해 수비에 함정을 가하고, 공을 뒤집는 것이 아니라 복싱을 하는 등 이 모든 것이 NBA 팀이 해야 할 간단한 일처럼 보입니다.\n아쉽게도 Pels 시즌이 정말로 다가오고 있으며, 우리도 같은 시즌을 더 맞이하고 있는 것 같습니다.\n가장 나쁜 점은 제가 이 사실을 충분히 알고 있다는 점이며, 다음 게임에서도 상황이 똑같은 방식으로 진행되면 똑같이 속상할 것입니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -18108,8 +18096,8 @@
       "title_ko": "나는 너무 고통스러워",
       "body_ko": "두 번째로 이 팀이 뭔가를 할 거라고 생각하게 만들면 그들은 내가 왜 그들에 대한 믿음이 별로 없는지 다시 한번 상기시켜 줍니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
-      "content_error": "HTTP 429",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "content_error": "HTTP 404",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
     {
@@ -18123,7 +18111,7 @@
       "status": "partial",
       "title_ko": "게임 후 스레드: 덴버 너기츠(1-1), OT에서 뉴올리언스 펠리컨스(0-3), 141-135 패배 | NBA | 2026년 10월 24일",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -18219,7 +18207,7 @@
       "title_ko": "난 못해",
       "body_ko": "매 경기마다 일찍 일어나 펠리컨을 보기 위해 일찍 자요.\n매 경기, 나는 우리가 플레이하는 방식에 대해 희망으로 가득 차 있고, 매 경기마다 우리 팀이 4위를 기록하고 있습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -18328,7 +18316,7 @@
       "title_ko": "펠리컨이 아슬아슬한 게임 도전에서 승리했습니다: 불가능합니다!!!",
       "body_ko": "처음 3경기는 정말 믿을 수가 없어요....",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -18395,7 +18383,7 @@
       "title_ko": "3경기 만에 시즌 끝났다",
       "body_ko": "게임이 3개뿐인 건 알지만, 맙소사, 대체 뭐야?\n23까지 올라가도 우리는 여전히 패배할 방법을 찾습니다.\n연속 두 번째 게임인 건 알지만, 끝내야 해요.\n특히 좋은 팀을 상대로는요.\n4쿼터를 합치고 게임을 종료할 수 없다면 연장 기간 동안 잘 플레이했다는 평가를 받을 수 없습니다.\n가장 실망스러운 부분은 어떤 리드도 안전하다고 느끼지 않는다는 것입니다.\n다른 팀들도 그들이 아무리 뒤쳐져 있더라도 우리가 그들에게 다시 돌아올 수 있는 기회를 줄 것이라는 것을 알고 있는 것 같습니다.\n그리고 위기의 순간이 오면 우리가 승리할 것이라는 확신이 전혀 없습니다.\n이 친구들은 생명을 구하기 위해 게임을 닫을 수 없습니다.\n나는 패배를 감당할 수 있지만 23점차 리드가 또 다른 리드로 바뀌는 것을 보면서 \"도대체 우리가 그걸 어떻게 졌지?\" 지친다.\n벌써 이런 짓에 지친 사람이 또 있나요?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -18589,7 +18577,7 @@
       "title_ko": "나 지금 진짜 토하고 싶어",
       "body_ko": "그들은 이번 4쿼터가 얼마나 나빴는지 지난 2경기에서 어떻게든 스스로 노력하고 있습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -18684,7 +18672,7 @@
       "title_ko": "게임 스레드: 뉴올리언스 펠리컨스 vs 덴버 너게츠",
       "body_ko": "현재 4쿼터 2분 55초 남았습니다.\n펠리컨은 119-113으로 상승했지만 한때 20포인트 상승했습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -19064,7 +19052,7 @@
       "status": "partial",
       "title_ko": "매 펠리컨스 경기 후 그래픽 만들기 - 2026년 10월 23일",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -19120,7 +19108,7 @@
       ],
       "summary_en": [],
       "processed_at": "2026-11-15T09:43:32.093248+00:00",
-      "content_error": "HTTP 404"
+      "content_error": "HTTP 429"
     },
     {
       "title": "I don't think Zion is being utilized effectively. Do you all agree?",
@@ -19134,7 +19122,7 @@
       "title_ko": "시온이 효과적으로 활용되고 있다고 생각하지 않습니다.\n다들 동의하시나요?",
       "body_ko": "나는 여러분 모두에게 열심히 물어볼 것이며 바닥은 여러분 모두에게 맡기겠습니다.\n우리가 Pels를 볼 때 눈에 띄는 문제 중 하나는 플레이메이킹이 부족하고 이 팀이 수비되는 방식이기 때문에 팀은 이 선수들이 추가 패스를 시도하지 않을 것이며 무너지거나 외곽으로 쫓겨나려고 하지 않을 것임을 알고 있기 때문입니다.\n공이 줄 위에 있지 않습니다.\n자이언은 생산적인 무언가로 이어지는 페인트 터치를 지속적으로 생성할 수 있는 유일한 사람입니다.\n두려움은 페인트 터치를 생성할 수 있지만 그가 그렇게 할 때 반드시 효율적이지는 않습니다.\n벗겨지고 방어를 읽지 않고 뒤집어집니다.\nDeJounte는 몇 년 동안 주요 림 프레셔맨이 아니었습니다.\n풀은 림에 압박을 가할 수 있고 역사적으로 좋은 피니셔이지만 그 역시 의심스러운 샷 선택을 가진 의심스러운 의사 결정자입니다.\n나는 Point Zion이 기능적이라고 생각하지 않지만 Zion이 공을 캐치하고 움직이며 그런 식으로 공격하게 하는 더 많은 행동을 볼 필요가 있다고 생각합니다.\nZion은 공을 잡고 찢고 바스켓에 도달할 수 있는 보조 행동을 만들기 위해 공이 없을 때 공을 요구하는 데 더 적극적이어야 하지만 실제로 효율적인 공격을 위해 신뢰할 수 있는 한 사람에게서 공격이 너무 자주 멀어집니다.\n다들 어떻게 생각하세요?\nZion은 두 경기에서 괜찮았지만 그가 괜찮지 않으면 이 팀은 승리하지 못할 것입니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -19150,7 +19138,7 @@
       "title_ko": "회전?",
       "body_ko": "내 \"누가 가장 많은 분 순위를 받아야 하는지\"는 다음과 같습니다.\n이 명단에는 훌륭한 수비 선수(Herb, DJM, Bey, Yves, Mathurin?)를 포용해야 합니다.\nJP나 Fears가 게임에 등장해도 우리의 공격은 별로 나아지지 않습니다.\n누가 들어가든 공격적으로는 같은 결과인 것 같다.\nHerb가 PT를 받지 못하는 것은 미친 일입니다.\n그는 심지어 Willie Green이나 Borrego 밑에서 충분히 활용되지 못했습니다.\n허브\nDJM\n트레이\n사디크 베이\n시온\n마튀랭\n이브\nDQ\n두려움\n조던 풀",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -19166,7 +19154,7 @@
       "title_ko": "펠리컨스의 이브 미시, 왼쪽 무릎 부상 평가 중",
       "body_ko": "https://www.yardbarker.com/nba/articles/pelicans_yves_missi_being_evaluated_for_left_knee_injury/s1_14822_44466829\n\"이전 1라운드 지명자는 토요일 덴버에서 재평가될 것입니다.\"",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -19446,7 +19434,7 @@
       "title_ko": "컵 나이트 당일 티켓을 구매하시나요?",
       "body_ko": "안녕하세요 여러분!\n서브를 검색해본 결과 경기 당일 티켓 가격이 인하될 것이라는 일반적인 인상을 받았습니다. 하지만 NBA 컵 나이트에 그렇게 하는 것에 대한 구체적인 정보를 찾지 못했습니다.\n당일 Tix 구매에 대한 경험이나 제안이 있는 사람이 있습니까?\n저는 11월 6일 팀버울브스와의 경기에 관심이 있어서 가격이 상대보다 조금 더 높을 것이라고 생각하고 가능한 최고의 거래를 원합니다 ㅋㅋㅋ.\n어떤 정보라도 대단히 감사하겠습니다!\n모여라✌️",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -19503,7 +19491,7 @@
         "당일 Tix 구매에 대한 경험이나 제안이 있는 사람이 있습니까?",
         "저는 11월 6일에 팀버울브스와 경기하는 데 관심이 있어서 가격이 상대보다 조금 더 높을 것이라고 생각하고 가능한 최고의 거래를 원합니다 ㅋㅋㅋ."
       ],
-      "content_error": "HTTP 429"
+      "content_error": "HTTP 404"
     },
     {
       "title": "2 Games In...",
@@ -19604,7 +19592,7 @@
       "title_ko": "경기 후 스레드: 유타 재즈(1-1), 뉴올리언스 펠리컨스(0-2), 120-119 패배 | NBA | 2026년 10월 23일",
       "body_ko": "이 게시물에는 이전 Reddit에서 지원되지 않는 콘텐츠가 포함되어 있습니다.\n전체 게시물을 보려면 여기를 클릭하세요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -19618,7 +19606,7 @@
       "status": "partial",
       "title_ko": "[하이라이트] 조던 풀이 역겨운 스텝백 3점슛으로 이사야 콜리어를 쓰러뜨렸습니다!",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -19787,7 +19775,7 @@
       "title_ko": "Missiah는 9캣 가치에서 모든 센터를 선도합니다.",
       "body_ko": "Missi는 게임당 9가지 범주의 판타지 가치에서 리그 최고의 센터이며 모든 플레이어 중 8위입니다.\n그는 Anthony Davis를 제치고 Sabonis, Jabari Smith Jr.보다 훨씬 앞서 있습니다.\n그리고 쳇.\n그는 단지 13점을 얻었는데, 이는 재미있는 부분이다.\n가치는 그 밖의 모든 것에서 나옵니다. 14리바운드, 5어시스트, 3블록, 스틸, 83% 슈팅에서 30분 이내에 단 1번의 턴오버를 기록했습니다.\n판타지 가치는 9가지 범주를 모두 포함하므로 효율적이고 리바운드하며 림을 보호하고 뒤집지 않는 빅 선수가 34타를 떨어뜨리는 선수를 이길 수 있습니다.\n이것이 그가 포인트의 3분의 1에서 AD의 가치를 일치시키는 방법입니다.\n오랫동안 미시아가 우리를 통치하시기를 바랍니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "Cheeseish",
@@ -19939,7 +19927,7 @@
       "status": "partial",
       "title_ko": "매 펠리컨스 경기 후 그래픽 만들기 - 2026년 10월 21일",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20076,7 +20064,7 @@
       "status": "partial",
       "title_ko": "제로 피어스(Zero Fears) - 영 플라야",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "body_en": "",
       "comments": [
         {
@@ -20167,7 +20155,7 @@
       "title_ko": "페이서스는 정말 좋은 팀이다.",
       "body_ko": "나는 어제 본 것을 좋아합니다.\n예, 우리는 좀 더 긴장을 늦추지 않고 실제로 승리할 수도 있었습니다. 하지만 우리는 리그 최고의 팀 중 하나와 맞붙었습니다.\n내 생각에 사람들은 Pacers가 팀이라는 사실을 무시/망각하고 있는 것 같아요.\n이다\n지난 시즌 최고의 선수 없이 탱킹을 했기 때문에 정말 좋았습니다.\n그 명단의 더 나쁜 버전은 2시즌 전 NBA 챔피언이 되기까지 1경기 남았다는 것입니다.\nHali는 이 리그 최고의 선수 중 한 명이고, Siakam은 상위 20위 선수이며, Zubac/Nembhard/Oubre는 모두 합법적인 평균 이상의 선발 투수입니다.\n서류상으로는 우리보다 훨씬 나은 명단이지만, 우리는 내내 그들과 함께 있었습니다.\n어젯밤 이후 나는 오랜만에 처음으로 다음에 무슨 일이 일어날지 정말 기대됩니다.\nJamahl Mosley는 빌어먹을 G이고 한 게임이 지났는데 절뚝거리는 Willie와 벌써 밤낮의 차이가 엄청나네요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20538,7 +20526,7 @@
       "title_ko": "\"3개의 리바운드로는 유연성을 발휘할 수 없습니다\" - Charles Barkley는 Zion Williamson의 부진한 시즌 개막전을 조롱했습니다.",
       "body_ko": "Chuck은 Pelicans의 운동 강국에게 더 많은 것을 요구합니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20554,7 +20542,7 @@
       "title_ko": "4회 9분 남았을 때 보너스?",
       "body_ko": "집에 없고 운전하면서 게임을 듣고 있었어요.\n3분 안에 5~6번 파울을 범하는 일련의 과정을 누군가 나에게 설명해 줄 수 있나요?\n합법적이었나요?\n가짜였나요?\n내 말은, 우리는 기록적인 시간 안에 그것들을 보너스에 넣은 다음 계속해서 그것들과 하나를 주었다는 것입니다.\n그들이 거친 선두를 차지하자 속도가 느려진 것 같습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20634,7 +20622,7 @@
       "status": "partial",
       "title_ko": "JPE - 조던 풀 경험",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "Independent-Craft634",
@@ -20697,7 +20685,7 @@
       "title_ko": "내가 넘어진 걸까, 아니면 오늘 누군가가 이걸 입었나?",
       "body_ko": "맹세코 그들이 4쿼터에서 파울을 위해 싸울 때 벤치 위나 근처에 있는 누군가가 이것을 입고 있었지만 가게에는 청소년 버전만 있습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20713,7 +20701,7 @@
       "title_ko": "게임 후 스레드",
       "body_ko": "펠리컨은 기절을 잃었습니다!\n자이언은 스테판 커리\n이브는 웸비야\nDQ는 요키치\n팀은 열심히 경기하고 있으며 이번 시즌에 70승을 거둘 것입니다.\n토요일에 봐요!",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "ToothEducational7795",
@@ -20806,8 +20794,8 @@
       "status": "partial",
       "title_ko": "손실은 손실이지만",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
-      "content_error": "HTTP 404",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
+      "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
     {
@@ -20822,7 +20810,7 @@
       "title_ko": "경기 후 스레드: 인디애나 페이서스(1-0), 뉴올리언스 펠리컨스(0-1), 123-120 패배 | NBA | 2026년 10월 21일",
       "body_ko": "이 게시물에는 이전 Reddit에서 지원되지 않는 콘텐츠가 포함되어 있습니다.\n전체 게시물을 보려면 여기를 클릭하세요",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20836,7 +20824,7 @@
       "status": "partial",
       "title_ko": "이기든 지든 군중의 소리를 듣는 게 이렇게 아름다워",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -20864,7 +20852,7 @@
       ],
       "summary_en": [],
       "processed_at": "2026-10-29T09:52:15.552914+00:00",
-      "content_error": "HTTP 429"
+      "content_error": "HTTP 404"
     },
     {
       "title": "Please don't do this to us",
@@ -20878,7 +20866,7 @@
       "title_ko": "제발 우리에게 이러지 마세요",
       "body_ko": "우리 이거 가질 수 없나요?\n제발?????",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20894,7 +20882,7 @@
       "title_ko": "이브 미시(Yves Missi)의 스트레스 테스트",
       "body_ko": "오프닝 나이트 전 포드에서 Missi가 처음 5~10경기 동안 직면하게 될 Mosley의 새로운 평가 일정을 살펴봅니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [],
       "summary_en": [
         "Pod before Opening Night looking at Mosley’s new eval schedule at what Missi is facing over the first 5-10 games…"
@@ -20918,7 +20906,7 @@
       "title_ko": "나를 사용",
       "body_ko": "시즌권이 있는데 자리를 못 채우신다면 제가 바로 당신의 허클베리입니다.\nHornets 시절부터 팬이었고 Blender 근처에 살고 있습니다.\n빈 자리로 자신과 팀/베이스를 당황하게 하지 마세요!\n나를 이용하세요.\n나는 재판매나 이상한 것에 관심이 없으며 원하시면 경품을 제공해 드리겠습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20934,7 +20922,7 @@
       "title_ko": "그래픽 티셔츠",
       "body_ko": "첫 번째 펠리컨 게임에 가는데 멋진 모습을 보여주고 싶어요!\n멋진 디자인의 셔츠를 어디서 구할 수 있는지 추천해 주실 수 있나요?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -20948,7 +20936,7 @@
       "status": "partial",
       "title_ko": "시온 윌리엄슨NNNN",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -21024,7 +21012,7 @@
       "status": "partial",
       "title_ko": "펠스는 좋은 휘파람 소리를 냈습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -21200,7 +21188,7 @@
       "thumbnail": "https://preview.redd.it/6v3k8gmucwwh1.jpeg?width=640&crop=smart&auto=webp&s=032b1f95771d5a1ca21567d78dcf9615baa5dd19",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "게임 시간 적합성 확인.\n할리반은 결코 기회를 잡지 못했습니다!"
@@ -21308,7 +21296,7 @@
       "body_en": "Maybe they’ll take Poole back?",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "title_ko": "[Charania] 골든스테이트는 POTS(자세 기립성 빈맥 증후군)로 불리는 자가면역 질환의 재발 증상을 다루면서 현재 농구계에서 자신의 미래를 심각하게 고민하고 있는 Kristaps Porzingis의 트레이드 루트를 탐색하기 시작했다고 소식통이 ESPN에 전했습니다.",
       "body_ko": "어쩌면 그들이 풀을 다시 데려갈지도 모르죠?",
       "comments": [
@@ -21397,7 +21385,7 @@
       "thumbnail": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "판매되는 주차권이 있나요?"
@@ -21465,7 +21453,7 @@
       "body_en": "I have them a playin in team. At most 7th seed. Excited to see if coaching improves .\nI’m excited to see Queen fears and yves development.",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "예측?",
       "body_ko": "나는 그들에게 팀으로 플레이하도록 했습니다.\n많아야 7번째 시드입니다.\n코칭이 개선될지 기대됩니다.\nQueen의 두려움과 이브의 발전을 보게되어 기쁩니다.",
@@ -21559,7 +21547,7 @@
       "thumbnail": "",
       "status": "partial",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "title_ko": "오늘 밤 할리반을 억제하고 제한하는 것이 쉽지는 않겠지만 가능합니다."
@@ -23514,7 +23502,7 @@
       "title_ko": "[경기 토론] 뉴올리언스 펠리컨스 대 댈러스 매버릭스 — 프리시즌 3차전",
       "body_ko": "Mavs 엿 먹어라.\n게임 @ 19:00 CST\n혹시 나중에 게임 후 글을 올리고 싶은 분이 계시다면 저는 아마 자고 있을 것 같습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "TarzantheMan",
@@ -23609,7 +23597,7 @@
       "title_ko": "모든 세대의 펠리컨스 팬들에게 묻습니다!",
       "body_ko": "안녕하세요, Pelicans 팬 여러분, 저는 각 프랜차이즈의 가장 큰 이변(승리할 것으로 예상되지 않았을 때)과 각 프랜차이즈의 가장 큰 질식(심각하게 느껴지셨다면 죄송합니다)에 대한 영상을 만들고 있습니다.\n각각에 대해 추측이 있지만 실제 펠리컨스 팬들에게 여러분이 어떻게 생각하는지, 그리고 제가 살펴보아야 할 더 나은 답변이 있는지 물어보고 싶었습니다.\n나는 ~을 고려하고 있다\n당황하다\n엄밀히 말하면 그 팀이 이기지 못하거나 큰 약자여서 이겼을 때와 마찬가지입니다.\n에이\n초크\n팀이 승리할 것으로 예상됐지만 성과가 저조했을 때일 수도 있고, 중요한 경기나 플레이오프에서 큰 선두를 날렸을 때(이런 수준에 해당하는 것)일 수도 있습니다.\n플레이오프에서 리드가 터질 수도 있습니다(예: 3-1 리드).\n여러분의 생각을 알려주세요. 완료되면 여기에 동영상을 링크하겠습니다.\n이번시즌도 잘 부탁드려요!!",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "Brave-Survey-67",
@@ -23827,7 +23815,7 @@
       "title_ko": "제가 이상하다고 해도 좋습니다",
       "body_ko": "다들 어떻게 생각하시는지 알고 싶습니다. 뉴올리언스의 누구도 Zion을 포기할 준비가 되어 있지 않을 것 같습니다. 하지만 조직이 Queens를 중심으로 Zion을 포기하기로 선택한다면 이는 괜찮은 거래가 될 수 있습니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -24106,7 +24094,7 @@
       "title_ko": "이제 이 구단에 지친 분 있나요?",
       "body_ko": "이기기를 원하지만 전혀 긍정적인 움직임이 없거나 다시 시작하지 않는 끊임없는 울타리, 우리의 정점이 몰래 플레이인 모습을 보일 수도 있다는 것을 아는 것은 너무 피곤합니다. 이 시점에서 제가 90% 아웃된 것 같은 느낌이 듭니다. 여러분 중 일부는 그만 두기까지 얼마나 남았습니까?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "Odd_String1181",
@@ -24320,7 +24308,7 @@
       "title_ko": "Trey가 프리시즌 2차전에서 Giannis와 Bam을 제치고 승리를 거두었습니다.",
       "body_ko": "프리시즌에 대해 어떻게 생각하시는지 말씀해 보세요. 하지만 그건 냉혹했습니다.🤣\nTrey가 그것을 페인트로 가져갈 때 그것을 보는 것을 좋아합니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "content_error": "HTTP 429",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다."
     },
@@ -24336,7 +24324,7 @@
       "title_ko": "조던 풀(Jordan Poole)은 역대 가장 혼란스러운 선수입니다.",
       "body_ko": "이 남자는 완전히 완성된 모습에서 이런 모습으로 변했습니다.\n나는 그가 어떻게 어느 날 밤에는 멋져 보였고 다음 날에는 완전히 다른 선수처럼 보일 수 있다는 것을 이해할 수 없습니다.\n나는 그것이 단지 프리시즌 경기라는 것을 알고 있지만, 이것이 그와 항상 함께 있었던 방식입니다.\n그 사람이 양동이를 원하면 가장 높은 수준에서 얻을 수 있습니다.\n이렇게 플레이하면 그는 팀 내 최고의 선수처럼 보인다.\n그가 선수로서 어떤 사람이 될 수 있는지, 그리고 그가 실제로 일관성을 유지한다면 NBA에서 어떤 영향을 미칠 수 있을지 상상해 보세요.\n그래도 나는 그를 응원합니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "breesyroux",
@@ -24522,7 +24510,7 @@
       "title_ko": "미시는 아직도 공을 못잡아요",
       "body_ko": "Fears는 그에게 어떤 이유로든 잡을 수 없는 완벽한 패스를 던지고 있습니다.\nGuy는 여름 내내 TikTok 실시간으로 Fortnite를 플레이했는데 이제 공을 잡을 수 없습니다",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "mk512",
@@ -24619,7 +24607,7 @@
       "title_ko": "이제 놓아줄 시간이다… 시온은 프랜차이즈 리더가 될 수 없다",
       "body_ko": "이 버전의 Zion은 단순히 프랜차이즈 플레이어가 될 수 없습니다.\n가치를 얻으려면 그를 내보내야 하고, 특히 Trey Murphy도 마찬가지입니다.\n트레이는 훌륭하지만 그 옆에 가드를 만드는 합법적인 플레이가 필요합니다.",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -24704,7 +24692,7 @@
         "가치를 얻으려면 그를 내보내야 하고, 특히 Trey Murphy도 마찬가지입니다.",
         "트레이는 훌륭하지만 그 옆에 가드를 만드는 합법적인 플레이가 필요합니다."
       ],
-      "content_error": "HTTP 429"
+      "content_error": "HTTP 404"
     },
     {
       "title": "If Derick Queen averages 30+ minutes a game he will be in MVP conversations.",
@@ -24904,7 +24892,7 @@
       "title_ko": "프리시즌 개막전에 대해 어떻게 생각하시나요?",
       "body_ko": "-첫 번째 부대는 OKC의 두 번째 부대에 의해 인수되었습니다.\n한 프리시즌 경기에서 너무 열광하지는 않지만 첫 번째 경기에서 가장 멋진 모습은 아닙니다.\nDJM의 표정이 좋지 않았습니다.\nMissi는 쉬운 샷을 너무 많이 놓쳤습니다.\n경기 초반 덩크슛을 시도하는 자이언의 미친 속도 드라이빙은 보기에 좋았다.\n- 두 번째 유닛은 괜찮아 보입니다.\nQueen은 그의 방어가 여전히 불안정하고(Mara는 좋아 보였지만) Fears가 앞으로 몇 년 동안 문제가 될지라도 마음대로 라인에 도달했습니다.\nMathurin과의 케미스트리도 좋아 보였습니다.\n브라이스는 좋은 경기를 펼쳤습니다.\n-23다운에서 돌아와서, 누가 반대하든 신경 안 쓰고 뭔가를 보여줬어요.\n팀은 첫 번째 프리시즌 경기까지 쉽게 생각하고 수건을 던질 수도 있었습니다.\n46-16으로 경기를 마무리하는 것은 지난 시즌 엄청난 양의 경기에서 승리한 팀에게 자신감을 심어주는 요소였습니다.\n-나에게 대규모 업그레이드를 보여준 수비에 대해서는 많이 보지 못했지만 다시 한 번 유일한 게임입니다.\n나는 이 서브의 절반이 무슨 일이 있어도 파멸과 우울함이라는 것을 알고 있고 다른 하나는 낙관적이므로 첫 번째 프리 시즌 경기에서 과잉 반응이 있다고 확신합니까?",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "comments": [
         {
           "author": "jgman22",
@@ -25003,7 +24991,7 @@
       "title_ko": "이번 선발 라인업에 대해 어떻게 생각하시나요?",
       "body_ko": "스타터\n두려움\n베이\n머피\n시온\n미시\n벤치\n머레이\n풀\n마튀랭\n허브\n여왕\n프리시즌 한 경기뿐이라는 건 알지만, 이번 변화에 대해 어떻게 생각하시나요?\n나는 이러한 라인업의 시너지 효과가 더 깨끗하다고 ​​생각합니다.\n선발 투수는 두 가드 위치 모두에서 향상된 슈팅 능력을 얻습니다.\nMissi는 수비 앵커입니다.\nPels가 실행하는 벤치 라인업이 무엇이든 훌륭해야 합니다. 이 라인업도 포함됩니다.\n이는 선발 투수가 벤치 선수보다 더 많은 시간을 플레이해야 한다는 의미는 아니며 단지 재능을 극대화하는 것입니다(그리고 선발 유닛을 플레이하여 Fears가 더 빨리 발전할 수 있도록 허용할 수도 있음).",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "comments": [
         {
@@ -25131,7 +25119,7 @@
       "status": "partial",
       "title_ko": "Bennedict Mathurin vs Thunder 2026년 10월 6일 전체 플레이",
       "translation_errors": {},
-      "last_attempt_at": "2026-12-14T11:59:03.149554+00:00",
+      "last_attempt_at": "2026-12-16T10:49:48.477574+00:00",
       "error": "원문 본문·댓글을 가져오지 못했습니다. 수집 가능한 내용은 번역했으며 다음 수집 때 재시도합니다.",
       "body_en": "",
       "comments": [
@@ -29463,24 +29451,24 @@
   "channels": {
     "youtube": {
       "state": "ready",
-      "checked_at": "2026-12-15T17:55:14.158650Z",
+      "checked_at": "2026-12-16T10:46:46.045051Z",
       "count": 200,
       "summarized": 48,
       "message": "매일 09:00·18:00에 펠리컨스 영상을 검색합니다. 자막 또는 영상 설명에서 핵심 내용 3개 이상을 한국어로 제공합니다."
     },
     "article": {
       "state": "partial",
-      "checked_at": "2026-12-15T17:55:03.581522Z",
+      "checked_at": "2026-12-16T10:46:38.825341Z",
       "count": 11,
       "pending": 15,
       "retention_days": 90,
-      "message": "선택한 5개 소스의 최근 90일 글 중 본문에서 펠리컨스 관련 내용을 확인한 아티클입니다. 본문·발행일 확인 대기 15건은 다음 수집에서 이어서 확인합니다. 90일 글 목록 추가 확인 중: In The N.O., Basketball Poetry, No Ceilings.",
+      "message": "선택한 5개 소스의 최근 90일 글 중 본문에서 펠리컨스 관련 내용을 확인한 아티클입니다. 수집 지연: In The N.O.. 본문·발행일 확인 대기 15건은 다음 수집에서 이어서 확인합니다. 90일 글 목록 추가 확인 중: In The N.O., Basketball Poetry, No Ceilings.",
       "sources": [
         {
           "id": "hardwood",
           "name": "The Hardwood Collective",
           "count": 3,
-          "checked_at": "2026-12-15T17:55:03.581522Z",
+          "checked_at": "2026-12-16T10:46:38.825341Z",
           "discovered": 101,
           "errors": [
             "rss: HTTP 404",
@@ -29493,12 +29481,14 @@
           "name": "In The N.O.",
           "count": 0,
           "backfill_pending": true,
-          "checked_at": "2026-12-15T17:55:03.581522Z",
-          "discovered": 20,
+          "checked_at": "2026-12-16T10:46:38.825341Z",
+          "discovered": 0,
           "errors": [
-            "archive: HTTP 400"
+            "list: HTTP 403",
+            "rss: HTTP 403",
+            "archive: HTTP 403"
           ],
-          "state": "ready"
+          "state": "partial"
         },
         {
           "id": "poetry",
@@ -29506,7 +29496,7 @@
           "count": 3,
           "archive_offset": 0,
           "backfill_pending": true,
-          "checked_at": "2026-12-15T17:55:03.581522Z",
+          "checked_at": "2026-12-16T10:46:38.825341Z",
           "discovered": 20,
           "errors": [
             "archive: HTTP 400"
@@ -29520,7 +29510,7 @@
           "count": 0,
           "archive_offset": 0,
           "backfill_pending": false,
-          "checked_at": "2026-12-15T17:55:03.581522Z",
+          "checked_at": "2026-12-16T10:46:38.825341Z",
           "discovered": 10,
           "errors": [],
           "state": "ready",
@@ -29532,7 +29522,7 @@
           "count": 5,
           "archive_offset": 0,
           "backfill_pending": true,
-          "checked_at": "2026-12-15T17:55:03.581522Z",
+          "checked_at": "2026-12-16T10:46:38.825341Z",
           "discovered": 20,
           "errors": [
             "archive: HTTP 400"
@@ -29554,7 +29544,7 @@
   "article_state": {
     "sources": {
       "hardwood": {
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "discovered": 101,
         "errors": [
           "rss: HTTP 404",
@@ -29564,17 +29554,19 @@
       },
       "intheno": {
         "backfill_pending": true,
-        "checked_at": "2026-12-15T17:55:03.581522Z",
-        "discovered": 20,
+        "checked_at": "2026-12-16T10:46:38.825341Z",
+        "discovered": 0,
         "errors": [
-          "archive: HTTP 400"
+          "list: HTTP 403",
+          "rss: HTTP 403",
+          "archive: HTTP 403"
         ],
-        "state": "ready"
+        "state": "partial"
       },
       "poetry": {
         "archive_offset": 0,
         "backfill_pending": true,
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "discovered": 20,
         "errors": [
           "archive: HTTP 400"
@@ -29585,7 +29577,7 @@
       "swish": {
         "archive_offset": 0,
         "backfill_pending": false,
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "discovered": 10,
         "errors": [],
         "state": "ready",
@@ -29594,7 +29586,7 @@
       "noceilings": {
         "archive_offset": 0,
         "backfill_pending": true,
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "discovered": 20,
         "errors": [
           "archive: HTTP 400"
@@ -30726,7 +30718,7 @@
       },
       "https://www.noceilingsnba.com/p/ahead-of-the-curve-2026-acc-bigs": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-09-25T13:01:34+00:00",
         "body_characters": 1429,
@@ -30746,7 +30738,7 @@
       },
       "https://www.noceilingsnba.com/p/the-shot-is-just-the-beginning-diving": {
         "result": "fetch_error",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings"
       },
       "https://www.basketballpoetry.com/p/9-nba-players-with-a-surprising-skill-b6d": {
@@ -30761,7 +30753,7 @@
       },
       "https://www.noceilingsnba.com/p/the-leap-before-the-leap-jacob-cofie": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-09-30T13:02:41+00:00",
         "body_characters": 3293,
@@ -30781,7 +30773,7 @@
       },
       "https://www.noceilingsnba.com/p/2027-nba-draft-mid-major-prospect": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-10-01T16:01:00+00:00",
         "body_characters": 2991,
@@ -30791,7 +30783,7 @@
       },
       "https://www.noceilingsnba.com/p/2026-ahead-of-the-curve-big-east": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-10-02T13:04:10+00:00",
         "body_characters": 977,
@@ -30811,7 +30803,7 @@
       },
       "https://www.noceilingsnba.com/p/the-los-angeles-clippers-and-the": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-10-05T16:01:22+00:00",
         "body_characters": 2838,
@@ -30881,7 +30873,7 @@
       },
       "https://www.noceilingsnba.com/p/2027-nba-draft-big-12-prospect-cheat": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-10-12T16:04:16+00:00",
         "body_characters": 2630,
@@ -30901,7 +30893,7 @@
       },
       "https://www.noceilingsnba.com/p/2027-nba-mock-draft-v1-video": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-10-14T16:01:25+00:00",
         "body_characters": 420,
@@ -31201,7 +31193,7 @@
       },
       "https://www.noceilingsnba.com/p/how-important-is-experience-in-building": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-09-18T13:01:45+00:00",
         "body_characters": 1559,
@@ -31221,7 +31213,7 @@
       },
       "https://www.noceilingsnba.com/p/colben-landrew-commands-your-attention": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-09-22T13:03:27+00:00",
         "body_characters": 1402,
@@ -31301,7 +31293,7 @@
       },
       "https://www.noceilingsnba.com/p/2027-nba-draft-big-10-prospect-cheat": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-10-22T16:02:35+00:00",
         "body_characters": 356,
@@ -31351,7 +31343,7 @@
       },
       "https://www.noceilingsnba.com/p/one-trick-pony-or-untapped-ancillaries": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-10-26T16:01:52+00:00",
         "body_characters": 0,
@@ -31781,7 +31773,7 @@
       },
       "https://www.noceilingsnba.com/p/2027-nba-mock-draft-v2-video": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-11-11T17:02:59+00:00",
         "body_characters": 377,
@@ -31941,7 +31933,7 @@
       },
       "https://www.noceilingsnba.com/p/the-most-intriguing-player-on-each": {
         "result": "preview_insufficient",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "2026-11-13T17:03:25+00:00",
         "body_characters": 0,
@@ -32211,7 +32203,7 @@
       },
       "https://www.noceilingsnba.com/p/in-person-scouting-notes-illinois-b96": {
         "result": "unrelated",
-        "checked_at": "2026-12-09T08:59:17.444613Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "noceilings",
         "published": "Tue, 08 Dec 2026 14:02:17 GMT",
         "body_characters": 8943,
@@ -32221,7 +32213,7 @@
       },
       "https://www.basketballpoetry.com/p/the-rockets-and-the-value-of-finding": {
         "result": "unrelated",
-        "checked_at": "2026-12-09T08:59:17.444613Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "poetry",
         "published": "Tue, 08 Dec 2026 17:51:10 GMT",
         "body_characters": 2173,
@@ -32241,7 +32233,7 @@
       },
       "https://theswishtheory.com/analysis/2026/12/scouting-prolific-prep-vs-img-academy-on-led-court": {
         "result": "fetch_error",
-        "checked_at": "2026-12-15T17:55:03.581522Z",
+        "checked_at": "2026-12-16T10:46:38.825341Z",
         "source_id": "swish",
         "published": "2026-12-09T16:59:04+00:00",
         "body_characters": 4762,
@@ -32437,7 +32429,7 @@
   "news_policy": {
     "version": 1,
     "english_complete": true,
-    "outside_date_window": 24,
+    "outside_date_window": 14,
     "kept_en": 18,
     "duplicate_story": 1,
     "kept_ko": 10,
